@@ -1,0 +1,9 @@
+/work/
+/logs/
+/assets/
+/cache/
+.venv/
+__pycache__/
+.env
+*.pt
+*.tar
