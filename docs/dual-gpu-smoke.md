@@ -10,28 +10,58 @@
 
 默认一次更新抽 4 个任务，每个任务 2 条轨迹。生成并发上限为 2，PPO mini-batch 为 4，每卡 PPO micro-batch 为 1。每种算法跑 2 次更新，每步存一份 rank 16、alpha 16 的适配器。训练后用最终适配器贪心解码固定开发集的前 2 项。两步和两项评测用于验证流程，正式实验另定样本量。
 
-## 准备云端环境与数据
+## 切换到冒烟分支
 
-1. 在共享存储的仓库根目录执行。训练使用已有的 ALFWorld GPU 虚拟环境，默认是 .venv。若原环境放在其他位置，设置 GPU_VENV 为它的绝对路径。沿用 environment.txt 中实机记录的 Torch 2.8、CUDA 12.8、vLLM 0.11.0、PEFT 及匹配的 FlashAttention。先复用 ALFWorld 的 TextWorld PDDL 补丁和数据归档。ALFWORLD_DATA 默认指向 work/alfworld，目录内有 json_2.1.1 等数据。
-2. 将两个 Qwen 基座放在 assets/Qwen2.5-1.5B-Instruct 和 assets/Qwen2.5-7B-Instruct，或设置 MODEL_PATH_1_5B 和 MODEL_PATH_7B 指向已缓存的完整目录。7B 可使用 Hugging Face 的分片 safetensors。若使用 HF_HOME 缓存，预下载和提交时用同一个缓存位置，作业会离线查找。
-3. 在准备节点运行下面的 WebShop 安装。它按固定修订获取上游模拟器，在独立的 Python 3.10、JDK 11 Conda 环境中安装依赖和构建索引。训练进程通过本机子进程调用模拟器。默认用 1,000 商品包的合成目标，按商品拆成互斥训练和开发集。完整商品包采用 WebShop 的人类目标划分，可用 setup_webshop.sh full 准备后再设置 WEBSHOP_PROFILE=full。若 Google Drive 无法下载，把该版本的原始 JSON 放在共享目录并设置 WEBSHOP_DATA_DIR 后重试。
+冒烟可以直接在 `codex/webshop-7b-smoke` 分支上进行。从尚未包含这些改动的仓库开始时，在共享存储中的现有训练仓库执行以下命令。
 
 ```bash
-# 在共享存储中使用实际路径。下列导出项按需要设置。
-# export GPU_VENV=/shared/existing-gpu-venv
-# export MODEL_PATH_1_5B=/shared/models/Qwen2.5-1.5B-Instruct
-# export MODEL_PATH_7B=/shared/models/Qwen2.5-7B-Instruct
-# export WEBSHOP_DATA_DIR=/shared/datasets/webshop
-bash tools/setup_webshop.sh small
-
-source "${GPU_VENV:-.venv}/bin/activate"
-# 7B 尚未缓存时，可在准备节点执行以下下载。
-# hf download Qwen/Qwen2.5-7B-Instruct --local-dir assets/Qwen2.5-7B-Instruct
-python tools/experiment.py --model-size 1.5b ${MODEL_PATH_1_5B:+--model-path "$MODEL_PATH_1_5B"}
-python tools/experiment.py --model-size 7b ${MODEL_PATH_7B:+--model-path "$MODEL_PATH_7B"}
+git fetch origin
+git switch codex/webshop-7b-smoke
+git pull --ff-only origin codex/webshop-7b-smoke
 ```
 
-默认 Conda 环境名为 webshop-cpu。设置 WEBSHOP_CONDA_ENV 可复用其他准备好的名称。用 WEBSHOP_PYTHON 明确指定解释器时，请在它所属的 Python 3.10 环境中提供 JDK 11。设有 ALF_WORK 或 WEBSHOP_ROOT 时，准备和提交应使用同一共享绝对路径。
+## 准备云端环境与数据
+
+训练使用已有的 ALFWorld GPU 虚拟环境，默认是 `.venv`。若原环境放在其他位置，设置 `GPU_VENV` 为它的绝对路径。沿用 `environment.txt` 中实机记录的 Torch 2.8、CUDA 12.8、vLLM 0.11.0、PEFT 及匹配的 FlashAttention。复用原有 ALFWorld TextWorld PDDL 补丁和数据归档。`ALFWORLD_DATA` 默认指向 `work/alfworld`，目录内有 `json_2.1.1` 等数据。
+
+### 准备 Qwen 基座模型
+
+每档模型只需准备一份基座，供使用该模型的作业共用。训练作业离线加载模型。7B 使用 `Qwen/Qwen2.5-7B-Instruct` 的完整模型目录，官方文件约 15.2 GB，包含配置、分词器和分片 safetensors。[Qwen 官方模型文件](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/tree/main)
+
+先在共享的仓库根目录激活 GPU 环境。若已有 Hugging Face 缓存，把 `HF_HOME` 设为原缓存的共享绝对路径，并在同一 shell 提交作业。未指定时，下面的命令会用与作业相同的默认缓存目录。
+
+```bash
+source "${GPU_VENV:-.venv}/bin/activate"
+export HF_HOME="${HF_HOME:-$PWD/cache/hf}"
+```
+
+已有完整模型目录时，复用仓库的 `assets/Qwen2.5-7B-Instruct` 和 `assets/Qwen2.5-1.5B-Instruct`，或按需导出 `MODEL_PATH_7B` 和 `MODEL_PATH_1_5B` 指向各自的共享绝对路径，例如 `export MODEL_PATH_7B=/shared/models/Qwen2.5-7B-Instruct`。也可以直接复用 `HF_HOME` 下的完整缓存快照。
+
+缺少哪档模型，就在能访问 Hugging Face 的准备节点执行对应的一条下载命令。默认的 `assets/` 模型目录已在 Git 忽略列表中。
+
+```bash
+hf download Qwen/Qwen2.5-7B-Instruct --local-dir assets/Qwen2.5-7B-Instruct
+hf download Qwen/Qwen2.5-1.5B-Instruct --local-dir assets/Qwen2.5-1.5B-Instruct
+```
+
+提交前用下面的命令检查两个基座。检查通过会打印解析后的目录。它会核对模型配置、分词器配置和权重文件是否齐全。提交作业时沿用同一组路径设置。
+
+```bash
+python tools/experiment.py --model-size 7b ${MODEL_PATH_7B:+--model-path "$MODEL_PATH_7B"}
+python tools/experiment.py --model-size 1.5b ${MODEL_PATH_1_5B:+--model-path "$MODEL_PATH_1_5B"}
+```
+
+### 安装 WebShop 模拟器
+
+在准备节点运行安装脚本。
+
+```bash
+bash tools/setup_webshop.sh small
+```
+
+脚本按固定修订获取上游模拟器，在独立的 Python 3.10、JDK 11 Conda 环境中安装依赖和构建索引。训练进程通过本机子进程调用模拟器。默认用 1,000 商品包的合成目标，按商品拆成互斥训练和开发集。完整商品包采用 WebShop 的人类目标划分，可用 `bash tools/setup_webshop.sh full` 准备后再设置 `WEBSHOP_PROFILE=full`。若 Google Drive 无法下载，把该版本的原始 JSON 放在共享目录并设置 `WEBSHOP_DATA_DIR` 后重试。
+
+默认 Conda 环境名为 `webshop-cpu`。设置 `WEBSHOP_CONDA_ENV` 可复用其他准备好的名称。用 `WEBSHOP_PYTHON` 明确指定解释器时，请在它所属的 Python 3.10 环境中提供 JDK 11。设有 `ALF_WORK` 或 `WEBSHOP_ROOT` 时，准备和提交应使用同一共享绝对路径。
 
 ## 空跑配置和提交两步作业
 
