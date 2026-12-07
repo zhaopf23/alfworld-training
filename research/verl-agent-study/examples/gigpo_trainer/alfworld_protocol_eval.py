@@ -58,17 +58,21 @@ def decision_prompt(body, question, label):
 
 
 class ModelPolicy:
-    def __init__(self, model_dir, adapter, device):
+    def __init__(self, model_dir, adapter, device, *, bf16=False, prompt_limit=2048, truncate=False):
         import torch
         from peft import PeftModel
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
         self.torch = torch
         self.device = device
+        self.prompt_limit = prompt_limit
+        self.truncate = truncate
         self.tokenizer = AutoTokenizer.from_pretrained(model_dir, padding_side="left", local_files_only=True)
         base = AutoModelForCausalLM.from_pretrained(
-            model_dir, torch_dtype=torch.float32, local_files_only=True
+            model_dir, torch_dtype=torch.bfloat16 if bf16 else torch.float32, local_files_only=True
         )
+        if truncate:
+            self.tokenizer.truncation_side = "left"
         if adapter is not None:
             base = PeftModel.from_pretrained(base, adapter, local_files_only=True)
         self.model = base.to(device).eval()
@@ -79,12 +83,13 @@ class ModelPolicy:
             self.tokenizer.apply_chat_template(chat(b), tokenize=False, add_generation_prompt=True)
             for b in bodies
         ]
-        inputs = self.tokenizer(texts, padding=True, add_special_tokens=False, return_tensors="pt").to(
-            self.device
-        )
+        encode = {"truncation": True, "max_length": self.prompt_limit} if self.truncate else {}
+        inputs = self.tokenizer(
+            texts, padding=True, add_special_tokens=False, return_tensors="pt", **encode,
+        ).to(self.device)
         width = inputs.input_ids.shape[1]
-        if width > 2048:
-            raise ValueError(f"Prompt length {width} exceeds 2048")
+        if width > self.prompt_limit:
+            raise ValueError(f"Prompt length {width} exceeds {self.prompt_limit}")
         processors = []
         if seeds is not None:
             # A private random stream for each row keeps EOS in another branch from shifting its draws.

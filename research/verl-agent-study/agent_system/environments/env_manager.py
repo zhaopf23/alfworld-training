@@ -690,28 +690,20 @@ def make_envs(config):
         return envs, val_envs
     elif "webshop" in config.env.env_name.lower():
         from agent_system.environments.env_package.webshop import build_webshop_envs, webshop_projection
-        if config.env.webshop.use_small:
-            file_path = os.path.join(os.path.dirname(__file__), 'env_package/webshop/webshop/data/items_shuffle_1000.json')
-            attr_path = os.path.join(os.path.dirname(__file__), 'env_package/webshop/webshop/data/items_ins_v2_1000.json')
-        else:
-            file_path = os.path.join(os.path.dirname(__file__), 'env_package/webshop/webshop/data/items_shuffle.json')
-            attr_path = os.path.join(os.path.dirname(__file__), 'env_package/webshop/webshop/data/items_ins_v2.json')
-        env_kwargs = {
-                    'observation_mode': 'text', 
-                    'num_products': None, 
-                    'human_goals': config.env.webshop.human_goals,
-                    'file_path': file_path,
-                    'attr_path': attr_path
-                    }
-        _envs = build_webshop_envs(seed=config.env.seed, env_num=config.data.train_batch_size, group_n=group_n, is_train=True, env_kwargs=env_kwargs, resources_per_worker=resources_per_worker)
-        _val_envs = build_webshop_envs(seed=config.env.seed + 1000, env_num=config.data.val_batch_size, group_n=1, is_train=False, env_kwargs=env_kwargs, resources_per_worker=resources_per_worker)
-
+        profile = config.env.webshop.get("profile", "small")
+        base_args = dict(profile=profile)
+        _envs = build_webshop_envs(
+            config.env.seed, config.data.train_batch_size, group_n, is_train=True,
+            manifest=config.env.webshop.get("training_manifest"), **base_args,
+        )
+        _val_envs = build_webshop_envs(
+            config.env.seed + 1000, config.data.val_batch_size, 1, is_train=False, **base_args,
+        )
         projection_f = partial(webshop_projection)
-        envs = WebshopEnvironmentManager(_envs, projection_f, config)
-        val_envs = WebshopEnvironmentManager(_val_envs, projection_f, config)
-        import time
-        time.sleep((config.data.train_batch_size * group_n + config.data.val_batch_size) * 0.1) # wait for the envs to be ready
-        return envs, val_envs
+        return (
+            WebshopEnvironmentManager(_envs, projection_f, config),
+            WebshopEnvironmentManager(_val_envs, projection_f, config),
+        )
     elif "appworld" in config.env.env_name.lower():
         from agent_system.environments.env_package.appworld import build_appworld_envs, appworld_projection
         _envs = build_appworld_envs(dataset_name='train', seed=config.env.seed, env_num=config.data.train_batch_size, group_n=group_n, start_server_id=0, resources_per_worker=resources_per_worker)

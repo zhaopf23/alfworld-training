@@ -318,5 +318,5 @@ env:
     search_depth: 30
     mode: tiny_rgb_array
   webshop:
-    use_small: True
-    human_goals: False
+    profile: small
+    training_manifest: null

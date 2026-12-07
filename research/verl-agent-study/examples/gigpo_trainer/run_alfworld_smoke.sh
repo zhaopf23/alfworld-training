@@ -7,7 +7,7 @@ if (( $# > 0 )); then
     shift
 fi
 
-if [[ "$ENGINE" == "vllm" ]]; then
+if [[ "$ENGINE" == vllm && "${GPUS:-1}" == 1 ]]; then
     export VLLM_ATTENTION_BACKEND=${VLLM_ATTENTION_BACKEND:-XFORMERS}
 fi
 

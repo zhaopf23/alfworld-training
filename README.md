@@ -22,15 +22,9 @@ model = PeftModel.from_pretrained(base, "weights/grpo/step2").eval()
 
 使用 Linux、Python 3.12、PyTorch 2.8、CUDA 12.8。environment.txt 是实机版本清单，含定制 FlashAttention，不能保证直接 pip 安装。需要可用的 .venv 和 TextWorld PDDL 规划器。仅在独立环境内对未修改的 TextWorld 1.7.0 包目录先用 patch --dry-run -p1 检查 patches/textworld.diff，再应用补丁，以复用规划器并支持关卡重载。
 
-把交接包的 Qwen 配置和分词器等放在 assets/Qwen2.5-1.5B-Instruct，游戏资源放在 work/alfworld，原 train.parquet 和 test.parquet 放在 work/data/alfworld-pilot-16/text。使用相同版本以匹配关卡哈希。仓库根目录执行以下命令，按集群调整分区。重复训练请用新的工作目录。
+把交接包的 Qwen 配置和分词器等放在 assets/Qwen2.5-1.5B-Instruct，游戏资源放在 work/alfworld，旧单卡数据放在 work/data/alfworld-pilot-16/text。使用相同版本以匹配关卡哈希。
 
-```bash
-source .venv/bin/activate
-python tools/download_model.py
-mkdir -p logs work/schedules
-cp manifests/*.json work/schedules/
-sbatch train.sbatch
-```
+新版 train.sbatch 用于 WebShop 和 ALFWorld 的双卡两步冒烟。提交前按 [双卡冒烟交接](docs/dual-gpu-smoke.md) 准备两套环境、模型和数据，检查阵列参数。原 ALFWorld 单卡入口为 tools/long_baseline.sh，继续接收 {grpo|gigpo} SEED 和原训练清单。显式传入环境可用同一入口切换 alfworld 或 webshop。
 
 在已分配 GPU 的计算节点上评测随仓库发布的权重。评测采用贪心解码，每关最多 50 个动作，每步最多 256 tokens。
 

@@ -1314,6 +1314,16 @@ class RayPPOTrainer:
 
                 # TODO: make a canonical logger that supports various backend
                 logger.log(data=metrics, step=self.global_steps)
+                if metrics_path := os.environ.get("TRAIN_METRICS_JSONL"):
+                    import json
+
+                    row = {
+                        "update": self.global_steps,
+                        "seconds": timing_raw["step"],
+                        "timing": timing_raw,
+                    }
+                    with open(metrics_path, "a", encoding="utf-8") as stream:
+                        stream.write(json.dumps(row, allow_nan=False) + "\n")
 
                 progress_bar.update(1)
                 self.global_steps += 1

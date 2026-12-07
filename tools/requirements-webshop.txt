@@ -1,0 +1,15 @@
+beautifulsoup4==4.11.1
+cleantext==1.1.4
+Flask==2.1.2
+Werkzeug==2.1.0
+gdown>=5,<6
+gym==0.26.2
+numpy==1.26.4
+pyserini==0.17.0
+rank-bm25==0.2.2
+requests-mock
+rich==12.4.4
+selenium==4.2.0
+spacy==3.7.2
+thefuzz==0.19.0
+transformers==4.51.1

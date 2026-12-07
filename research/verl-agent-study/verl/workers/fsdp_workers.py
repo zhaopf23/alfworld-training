@@ -768,7 +768,11 @@ class ActorRolloutRefWorker(Worker):
         if self._is_offload_param:
             load_fsdp_model_to_gpu(self.actor_module_fsdp)
 
-        self.checkpoint_manager.save_checkpoint(local_path=local_path, hdfs_path=hdfs_path, global_step=global_step, max_ckpt_to_keep=max_ckpt_to_keep)
+        if os.environ.get("TRAIN_ADAPTER_ONLY") == "1":
+            if not self._is_lora:
+                raise ValueError("Adapter-only saving requires LoRA")
+        else:
+            self.checkpoint_manager.save_checkpoint(local_path=local_path, hdfs_path=hdfs_path, global_step=global_step, max_ckpt_to_keep=max_ckpt_to_keep)
         dist.barrier()
 
         if self._is_lora and isinstance(self.actor_module, PeftModel):
