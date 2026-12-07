@@ -9,16 +9,15 @@ import re
 import subprocess
 from pathlib import Path
 
-from experiment import sha256_file
+from experiment import require_dual_gpu, sha256_file
 
 
 def gpu_ids():
+    require_dual_gpu()
     import torch
     import flash_attn  # noqa: F401 - verify the import in the GPU environment
     import vllm  # noqa: F401
 
-    if torch.cuda.device_count() != 2:
-        raise RuntimeError(f"Exactly two visible CUDA devices are required, got {torch.cuda.device_count()}")
     query = subprocess.check_output([
         "nvidia-smi", "--query-gpu=index,uuid,name,memory.total", "--format=csv,noheader,nounits",
     ], text=True)

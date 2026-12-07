@@ -43,7 +43,7 @@ mkdir -p logs
 UPDATES=2 sbatch --parsable train.sbatch
 ```
 
-作业默认使用仓库已有的 gpu_4090 分区名。使用其他分区时按云平台实际名称传 sbatch --partition。阵列设置为 0–5%1，单节点两张卡，24 个 CPU 核。7B 采用 FSDP 与 vLLM TP=2，bf16、梯度检查点、去 padding、参数及优化器 CPU offload、每卡 micro-batch 1，生成显存比例默认为 0.45。
+作业默认使用仓库已有的 gpu_4090 分区名。使用其他分区时按云平台实际名称传 sbatch --partition。阵列设置为 0–5%1，单节点两张卡，24 个 CPU 核。7B 采用 FSDP 与 vLLM TP=2，bf16、梯度检查点、去 padding、参数及优化器 CPU offload、每卡 micro-batch 1，生成显存比例默认为 0.45。Slurm 入口和直接调用的双卡训练入口都会检查当前进程能否看到两张 CUDA 卡，设备数不符时会在训练前退出。
 
 训练清单和开发集清单在共享目录生成，由同组作业复用。需要在排队前验收数据依赖时，可在准备节点先生成两种环境的清单。下例用阵列默认的 4 个任务每步，ALFWorld 的旧 16 任务清单仍使用原路径。
 

@@ -114,6 +114,7 @@ if (
     raise SystemExit(f"Schedule does not match launch arguments: {path}")
 PY
 model_args=(--model-size "$size")
+if (( gpus == 2 )); then model_args+=(--require-dual-gpu); fi
 if [[ -n "$requested_model" ]]; then model_args+=(--model-path "$requested_model"); fi
 export MODEL_PATH
 MODEL_PATH=$(python3 "$bundle/tools/experiment.py" "${model_args[@]}")

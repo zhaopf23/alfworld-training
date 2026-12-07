@@ -52,6 +52,14 @@ def weights(path):
     return files
 
 
+def require_dual_gpu():
+    import torch
+
+    visible = torch.cuda.device_count()
+    if visible != 2:
+        raise ValueError(f"Expected two visible CUDA devices in the training environment, found {visible}")
+
+
 def resolve_model(size, model_path=None):
     name = MODELS[size]
     if model_path is not None:
@@ -92,8 +100,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-size", choices=MODELS, required=True)
     parser.add_argument("--model-path")
+    parser.add_argument("--require-dual-gpu", action="store_true")
     args = parser.parse_args()
     try:
+        if args.require_dual_gpu:
+            require_dual_gpu()
         print(resolve_model(args.model_size, args.model_path))
     except (ValueError, OSError, ImportError) as exc:
         parser.exit(2, f"{exc}\n")
