@@ -13,6 +13,11 @@ from smoke_report import adapter_info, sampled_gpu_peaks
 
 CHECKPOINT_PREFIX = "global_step_"
 DEFAULT_REPORTS = ROOT / "results/dual-gpu-smoke-2026-12-08"
+FIRST_BATCH_CASES = [
+    f"{environment}-{size}-{method}"
+    for environment, size in (("alfworld", "1.5b"), ("webshop", "1.5b"), ("webshop", "7b"))
+    for method in ("grpo", "gigpo")
+]
 
 
 def write_json(path, data):
@@ -81,8 +86,6 @@ def prepare(args):
         write_json(marker, settings)
 
     step = checkpoint_step(args.run, target)
-    if args.phase == "eval" and step != target:
-        raise ValueError(f"Evaluation requires the final full checkpoint at update {target}; found {step}")
     if args.phase == "train" and step < calibration:
         raise ValueError(f"Complete and review the calibration through update {calibration} first; found {step}")
 
@@ -125,7 +128,7 @@ def summarize(args):
     rewards = [row["episode_reward"]["max"] for row in updates if "episode_reward" in row]
     settings = json.loads((args.run / "case.json").read_text())
     report = {
-        **settings, "status": "passed" if passed else "incomplete_or_failed",
+        **settings, "case": args.run.name, "status": "passed" if passed else "incomplete_or_failed",
         "resume_from_update": args.start, "requested_end_update": args.end, "latest_checkpoint": latest,
         "train_exit": args.train_exit, "oom_detected_in_logs": oom, "gpu_peaks": peaks,
         "min_sampled_free_mib": min(free, default=None), "max_episode_reward": max(rewards, default=None),
@@ -137,23 +140,32 @@ def summarize(args):
     return 0 if passed else 1
 
 
-def estimate(directory, updates, parallel_jobs):
-    reports = sorted(directory.glob("*/report.json"))
+def estimate(directory, updates, parallel_jobs, first_batch=False):
+    reports = {}
+    for path in sorted(directory.glob("*/report.json")):
+        report = json.loads(path.read_text())
+        reports[report["case"]] = report
     if not reports:
-        raise ValueError(f"No smoke reports under {directory}")
+        raise ValueError(f"No training reports under {directory}")
+    cases = FIRST_BATCH_CASES if first_batch else sorted(reports)
     estimates = []
     print("Case                        min/update  Train (h)  25% reserve included (h)")
-    for path in reports:
-        report = json.loads(path.read_text())
-        seconds = [row["seconds"] for row in report["updates"]]
+    for case in cases:
+        if case not in reports:
+            print(f"{case:<27} no timing data")
+            continue
+        seconds = [row["seconds"] for row in reports[case]["updates"]]
         if not seconds or not all(math.isfinite(value) and value > 0 for value in seconds):
-            raise ValueError(f"No valid update times in {path}")
+            raise ValueError(f"No valid update times for {case} under {directory}")
         mean = statistics.mean(seconds)
         hours = mean * updates / 3600
         estimates.append(hours)
-        print(f"{report['case']:<27} {mean / 60:>10.2f} {hours:>10.1f} {hours * 1.25:>25.1f}")
+        print(f"{case:<27} {mean / 60:>10.2f} {hours:>10.1f} {hours * 1.25:>25.1f}")
+    if not estimates:
+        raise ValueError(f"No matching training reports under {directory}")
     total_hours = sum(estimates)
-    print(f"{'All cases in series':<27} {'':>10} {total_hours:>10.1f} {total_hours * 1.25:>25.1f}")
+    label = "Known cases in series" if len(estimates) < len(cases) else "All cases in series"
+    print(f"{label:<27} {'':>10} {total_hours:>10.1f} {total_hours * 1.25:>25.1f}")
     if parallel_jobs > 1:
         jobs = min(parallel_jobs, len(estimates))
         loads = [0.0] * jobs
@@ -183,14 +195,15 @@ def main():
     report.add_argument("train_exit", type=int)
     timing = commands.add_parser("estimate")
     timing.add_argument("directory", type=Path, nargs="?", default=DEFAULT_REPORTS)
-    timing.add_argument("--updates", type=int, default=20)
+    timing.add_argument("--updates", type=int, default=150)
     timing.add_argument("--parallel-jobs", type=int, default=1)
+    timing.add_argument("--first-batch", action="store_true")
     args = parser.parse_args()
     try:
         if args.action == "estimate":
             if args.updates < 1 or args.parallel_jobs < 1:
                 parser.error("updates and parallel jobs must be positive")
-            estimate(args.directory, args.updates, args.parallel_jobs)
+            estimate(args.directory, args.updates, args.parallel_jobs, args.first_batch)
         elif args.action == "prepare":
             prepare(args)
         else:

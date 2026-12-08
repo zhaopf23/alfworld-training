@@ -6,7 +6,7 @@
 #SBATCH --gpus=2
 #SBATCH -c 12
 #SBATCH --time=03:00:00
-#SBATCH --array=0-5%1
+#SBATCH --array=0-3,6-7%1
 #SBATCH -o logs/%x-%A_%a.log
 set -euo pipefail
 umask 077
@@ -24,8 +24,8 @@ cd "$bundle"
 phase=${LONG_PHASE:-calibrate}
 label=${LONG_RUN:-}
 if (( dry_run )) && [[ -z "$label" ]]; then label=preview; fi
-if [[ ! "$task" =~ ^[0-5]$ || ! "$phase" =~ ^(calibrate|train|eval)$ || ! "$label" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]; then
-    echo "Use array index 0–5, LONG_PHASE=calibrate/train/eval and a LONG_RUN label." >&2
+if [[ ! "$task" =~ ^[0-7]$ || ! "$phase" =~ ^(calibrate|train|eval)$ || ! "$label" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]; then
+    echo "Use array index 0–7, LONG_PHASE=calibrate/train/eval and a LONG_RUN label." >&2
     exit 2
 fi
 if [[ "${GPUS:-2}" != 2 ]]; then
@@ -33,16 +33,16 @@ if [[ "${GPUS:-2}" != 2 ]]; then
     exit 2
 fi
 
-envs=(webshop webshop webshop webshop alfworld alfworld)
-sizes=(1.5b 1.5b 7b 7b 7b 7b)
-methods=(grpo gigpo grpo gigpo grpo gigpo)
-segments=(12 12 6 6 2 2)
+envs=(webshop webshop webshop webshop alfworld alfworld alfworld alfworld)
+sizes=(1.5b 1.5b 7b 7b 7b 7b 1.5b 1.5b)
+methods=(grpo gigpo grpo gigpo grpo gigpo grpo gigpo)
+segments=(12 12 6 6 2 2 2 2)
 environment=${envs[$task]}
 method=${methods[$task]}
 seed=${SEED:-17}
 per_job=${UPDATES_PER_JOB:-${segments[$task]}}
 export MODEL_SIZE=${sizes[$task]} GPUS=2
-export UPDATES=${UPDATES:-20} CALIBRATION_UPDATES=${CALIBRATION_UPDATES:-5}
+export UPDATES=${UPDATES:-150} CALIBRATION_UPDATES=${CALIBRATION_UPDATES:-5}
 if [[ ! "$UPDATES" =~ ^[1-9][0-9]*$ || ! "$CALIBRATION_UPDATES" =~ ^[1-9][0-9]*$ ]] ||
     (( CALIBRATION_UPDATES > UPDATES )); then
     echo "Use positive update counts with CALIBRATION_UPDATES at or below UPDATES." >&2
@@ -58,6 +58,11 @@ else
     export MAX_ENV_STEPS=${MAX_ENV_STEPS:-50} MAX_PROMPT_LENGTH=${MAX_PROMPT_LENGTH:-2048}
 fi
 export SAVE_FREQ=5 TRAIN_ADAPTER_ONLY=0 ALFWORLD_ARCHIVE_ADAPTERS=1 LONG_EVAL_CASES=${LONG_EVAL_CASES:-20}
+eval_points_per_job=${LONG_EVAL_POINTS_PER_JOB:-2}
+if [[ ! "$eval_points_per_job" =~ ^[1-9][0-9]*$ ]]; then
+    echo "LONG_EVAL_POINTS_PER_JOB must be a positive checkpoint count." >&2
+    exit 2
+fi
 if [[ ! "$seed" =~ ^(0|[1-9][0-9]*)$ || ! "$per_job" =~ ^[1-9][0-9]{0,2}$ || ! "$LONG_EVAL_CASES" =~ ^[1-9][0-9]*$ ]]; then
     echo "Use a numeric seed and positive UPDATES_PER_JOB and LONG_EVAL_CASES." >&2
     exit 2
@@ -71,6 +76,12 @@ if [[ "$phase" == calibrate ]]; then phase_target=$CALIBRATION_UPDATES; fi
 if (( dry_run )); then
     printf 'phase=%s run=%s calibration=%s total=%s updates_per_job=%s eval_cases=%s full_checkpoints_retained=2\n' \
         "$phase" "$label" "$CALIBRATION_UPDATES" "$UPDATES" "$per_job" "$LONG_EVAL_CASES"
+    if [[ "$phase" == eval ]]; then
+        printf 'environment=%s model=%s method=%s seed=%s points_per_job=%s output=%s\n' \
+            "$environment" "$MODEL_SIZE" "$method" "$seed" "$eval_points_per_job" "$case_dir"
+        python3 tools/learning_curve.py milestones "$UPDATES"
+        exit 0
+    fi
     if (( per_job > phase_target )); then per_job=$phase_target; fi
     RESUME_FROM_STEP=0 STOP_AT_UPDATE=$per_job bash tools/long_baseline.sh "$environment" "$method" "$seed" --dry-run
     exit 0
@@ -127,9 +138,8 @@ dev_manifest=${paths#*$'\n'}
 
 start=$(python3 tools/long_run.py prepare "$case_dir" "$attempt" "$environment" "$MODEL_SIZE" "$method" "$seed" "$phase")
 if [[ "$phase" == eval ]]; then
-    python3 -u tools/long_eval.py run dev --env "$environment" --model-size "$MODEL_SIZE" \
-        --adapter "$OUTPUT_DIR/adapters/global_step_$UPDATES" --output "$case_dir/dev" \
-        --limit "$LONG_EVAL_CASES" --batch 1 2>&1 | tee "$attempt/eval.log"
+    python3 -u tools/learning_curve.py evaluate "$case_dir" --max-points "$eval_points_per_job" \
+        2>&1 | tee "$attempt/eval.log"
     exit 0
 fi
 if (( start >= phase_target )); then
