@@ -58,11 +58,7 @@ def adapter_info(run, step):
     return info
 
 
-def summarize(run, stage, train_exit, eval_exit):
-    meta = json.loads((run / "case.json").read_text())
-    metrics_path = run / "train-metrics.jsonl"
-    updates = [json.loads(row) for row in metrics_path.read_text().splitlines()] if metrics_path.is_file() else []
-    telemetry = run / "gpu-train.csv"
+def sampled_gpu_peaks(telemetry):
     peaks = {}
     if telemetry.is_file():
         for row in csv.reader(telemetry.read_text().splitlines()):
@@ -71,6 +67,14 @@ def summarize(run, stage, train_exit, eval_exit):
             _, uuid, name, used, total = (value.strip() for value in row)
             peak = max(int(used), peaks.get(uuid, {}).get("peak_mib", 0))
             peaks[uuid] = {"name": name, "peak_mib": peak, "total_mib": int(total)}
+    return peaks
+
+
+def summarize(run, stage, train_exit, eval_exit):
+    meta = json.loads((run / "case.json").read_text())
+    metrics_path = run / "train-metrics.jsonl"
+    updates = [json.loads(row) for row in metrics_path.read_text().splitlines()] if metrics_path.is_file() else []
+    peaks = sampled_gpu_peaks(run / "gpu-train.csv")
     adapters = {str(step): adapter_info(run, step) for step in (1, 2)}
     summary_path = run / "dev" / "summary.json"
     dev = json.loads(summary_path.read_text()) if summary_path.is_file() else None

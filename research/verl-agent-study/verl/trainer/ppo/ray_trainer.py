@@ -20,12 +20,14 @@ This trainer supports model-agonistic model initialization with huggingface
 
 import json
 import os
+import shutil
 import uuid
 from collections import defaultdict
 from contextlib import contextmanager
 from copy import deepcopy
 from dataclasses import dataclass, field
 from enum import Enum
+from pathlib import Path
 from pprint import pprint
 from typing import Dict, Optional, Type
 
@@ -936,9 +938,6 @@ class RayPPOTrainer:
         torch.save(dataloader_state_dict, dataloader_local_path)
 
         if os.environ.get("ALFWORLD_ARCHIVE_ADAPTERS") == "1":
-            import shutil
-            from pathlib import Path
-
             archive = Path(self.config.trainer.default_local_dir).parent / "adapters"
             final = archive / f"global_step_{self.global_steps}"
             adapter_source = Path(actor_local_path) / "lora_adapter"
@@ -949,10 +948,21 @@ class RayPPOTrainer:
                 shutil.copytree(adapter_source, pending)
                 pending.rename(final)
 
-        # latest checkpointed iteration tracker (for atomic usage)
-        local_latest_checkpointed_iteration = os.path.join(self.config.trainer.default_local_dir, "latest_checkpointed_iteration.txt")
-        with open(local_latest_checkpointed_iteration, "w") as f:
-            f.write(str(self.global_steps))
+        checkpoint_root = Path(self.config.trainer.default_local_dir)
+        tracker = checkpoint_root / "latest_checkpointed_iteration.txt"
+        pending_tracker = tracker.with_suffix(".tmp")
+        pending_tracker.write_text(str(self.global_steps))
+        pending_tracker.replace(tracker)
+
+        keep = self.config.trainer.get("keep_full_checkpoints")
+        if keep:
+            completed = []
+            for path in checkpoint_root.glob("global_step_*"):
+                step = path.name.removeprefix("global_step_")
+                if step.isdecimal() and int(step) <= self.global_steps and path.is_dir() and not path.is_symlink():
+                    completed.append((int(step), path))
+            for _, path in sorted(completed)[:-keep]:
+                shutil.rmtree(path)
 
     def _load_checkpoint(self):
         if self.config.trainer.resume_mode == "disable":
@@ -1041,6 +1051,11 @@ class RayPPOTrainer:
         # load checkpoint before doing anything
         self._load_checkpoint()
 
+        stop_at_update = self.config.trainer.get("stop_at_update")
+        end_update = stop_at_update if stop_at_update is not None else self.total_training_steps
+        if stop_at_update is not None and not self.global_steps < end_update <= self.total_training_steps:
+            raise ValueError("stop_at_update must follow the checkpoint and stay within total_training_steps")
+
         # perform validation before training
         # currently, we only support validation using the reward_function.
         if self.val_reward_fn is not None and self.config.trainer.get("val_before_train", True):
@@ -1052,7 +1067,7 @@ class RayPPOTrainer:
                 return
 
         # add tqdm
-        progress_bar = tqdm(total=self.total_training_steps, initial=self.global_steps, desc="Training Progress")
+        progress_bar = tqdm(total=end_update, initial=self.global_steps, desc="Training Progress")
 
         # we start from step 1
         self.global_steps += 1
@@ -1080,7 +1095,7 @@ class RayPPOTrainer:
                     non_tensor_batch_keys=non_tensor_batch_keys_to_pop,
                 )
 
-                is_last_step = self.global_steps >= self.total_training_steps
+                is_last_step = self.global_steps >= end_update
 
                 with _timer("step", timing_raw):
                     # generate a batch
@@ -1315,13 +1330,15 @@ class RayPPOTrainer:
                 # TODO: make a canonical logger that supports various backend
                 logger.log(data=metrics, step=self.global_steps)
                 if metrics_path := os.environ.get("TRAIN_METRICS_JSONL"):
-                    import json
-
                     row = {
                         "update": self.global_steps,
                         "seconds": timing_raw["step"],
                         "timing": timing_raw,
                     }
+                    if stop_at_update is not None:
+                        row["episode_reward"] = {key: metrics[f"episode/reward/{key}"] for key in ("min", "mean", "max")}
+                        row["advantages"] = {key: metrics[f"critic/advantages/{key}"] for key in ("min", "max")}
+                        row["max_episode_length"] = metrics["episode/length/max"]
                     with open(metrics_path, "a", encoding="utf-8") as stream:
                         stream.write(json.dumps(row, allow_nan=False) + "\n")
 

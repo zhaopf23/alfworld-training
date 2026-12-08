@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fresh GRPO/GiGPO baseline in the active GPU environment.
+# GRPO/GiGPO baseline in the active GPU environment.
 set -euo pipefail
 legacy=0
 case "${1:-}" in
@@ -27,10 +27,24 @@ gen_batch=${GEN_BATCH:-4}
 mini=${PPO_MINI_BATCH_SIZE:-16}
 save=${SAVE_FREQ:-25}
 cpus=${RAY_CPUS:-24}
+stop_at=${STOP_AT_UPDATE:-}
+resume_step=${RESUME_FROM_STEP:-0}
+if [[ ! "$resume_step" =~ ^(0|[1-9][0-9]*)$ || ( -n "$stop_at" && ! "$stop_at" =~ ^[1-9][0-9]*$ ) ]]; then
+    echo "STOP_AT_UPDATE and RESUME_FROM_STEP must be numeric update counts." >&2
+    exit 2
+fi
 if [[ ! "$size" =~ ^(1\.5b|7b)$ ]]; then echo "MODEL_SIZE must be 1.5b or 7b." >&2; exit 2; fi
 for value in "$steps" "$gpus" "$train" "$group" "$val" "$gen_batch" "$mini" "$save" "$cpus"; do
     if [[ ! "$value" =~ ^[1-9][0-9]*$ ]]; then echo "Counts must be positive base-10 integers." >&2; exit 2; fi
 done
+if [[ -n "$stop_at" ]] && (( stop_at > steps || stop_at <= resume_step )); then
+    echo "STOP_AT_UPDATE must follow RESUME_FROM_STEP and stay within UPDATES=$steps." >&2
+    exit 2
+fi
+if (( resume_step > 0 )) && [[ -z "$stop_at" || "${TRAIN_ADAPTER_ONLY:-0}" == 1 ]]; then
+    echo "Continuing a segment requires STOP_AT_UPDATE and full checkpoints." >&2
+    exit 2
+fi
 if (( gpus > 2 || group < 2 || mini > train * group )); then
     echo "Use at most two GPUs, at least two trajectories per task and a mini-batch within the rollout batch." >&2
     exit 2
@@ -74,8 +88,9 @@ if [[ "$environment" == webshop ]]; then
     max_prompt=4096
 fi
 max_steps=${MAX_ENV_STEPS:-$max_steps}
+max_prompt=${MAX_PROMPT_LENGTH:-$max_prompt}
 max_response=${MAX_RESPONSE_LENGTH:-512}
-for value in "$max_steps" "$max_response"; do
+for value in "$max_steps" "$max_prompt" "$max_response"; do
     if [[ ! "$value" =~ ^[1-9][0-9]*$ ]]; then echo "Step and token limits must be positive integers." >&2; exit 2; fi
 done
 suffix=""
@@ -95,6 +110,9 @@ if (( dry_run )); then
         "$param_offload" "$optimizer_offload" "$memory"
     printf 'max_steps=%s prompt_tokens=%s response_tokens=%s schedule=%s output=%s\n' \
         "$max_steps" "$max_prompt" "$max_response" "$schedule" "${OUTPUT_DIR:-$default_run}"
+    if [[ -n "$stop_at" ]]; then
+        printf 'resume_from=%s stop_at=%s checkpoint_every=%s\n' "$resume_step" "$stop_at" "$save"
+    fi
     exit 0
 fi
 test -s "$schedule" || { echo "Missing schedule: $schedule" >&2; exit 2; }
@@ -127,15 +145,25 @@ export ALF_PARAM_OFFLOAD="$param_offload" ALF_OPTIMIZER_OFFLOAD="$optimizer_offl
 export ALFWORLD_ARCHIVE_ADAPTERS=${ALFWORLD_ARCHIVE_ADAPTERS:-1}
 export OUTPUT_DIR=${OUTPUT_DIR:-"$default_run"}
 OUTPUT_DIR="$(python3 -c 'from pathlib import Path; import sys; print(Path(sys.argv[1]).resolve())' "$OUTPUT_DIR")"
-mkdir -p "$(dirname "$OUTPUT_DIR")"
-mkdir "$OUTPUT_DIR"
-cp "$schedule" "$OUTPUT_DIR/schedule.json"
+if (( resume_step > 0 )); then
+    checkpoint="$OUTPUT_DIR/checkpoints/global_step_$resume_step"
+    if [[ ! -s "$checkpoint/data.pt" ]] || ! cmp -s "$schedule" "$OUTPUT_DIR/schedule.json"; then
+        echo "Resume requires the checkpoint and the original training schedule in $OUTPUT_DIR." >&2
+        exit 2
+    fi
+else
+    mkdir -p "$(dirname "$OUTPUT_DIR")"
+    mkdir "$OUTPUT_DIR"
+    cp "$schedule" "$OUTPUT_DIR/schedule.json"
+fi
 
 export DATA_ROOT=${DATA_ROOT:-"$ALF_WORK/data/alfworld-pilot-16"}
 export SKIP_DATA_PREPARE=1
 if [[ "$environment" == webshop ]] || (( train != 16 )); then
     export DATA_ROOT="$OUTPUT_DIR/data"
-    python3 "$bundle/tools/prepare_text_batch.py" "$DATA_ROOT/text" "$train" "$val"
+    if (( resume_step == 0 )); then
+        python3 "$bundle/tools/prepare_text_batch.py" "$DATA_ROOT/text" "$train" "$val"
+    fi
 fi
 overrides=(
     "algorithm.adv_estimator=$method" "env.env_name=$env_name" "env.seed=$seed"
@@ -153,10 +181,19 @@ overrides=(
 if [[ "$environment" == alfworld ]]; then
     overrides+=(
         "env.alfworld.trace_dir=$OUTPUT_DIR/traces" "+env.alfworld.training_manifest=$OUTPUT_DIR/schedule.json"
-        +env.alfworld.first_iteration=1 env.alfworld.sort_train_games=True
+        "+env.alfworld.first_iteration=$(( resume_step + 1 ))" env.alfworld.sort_train_games=True
     )
 else
     overrides+=(data.truncation=left "env.webshop.training_manifest=$OUTPUT_DIR/schedule.json" "env.webshop.profile=$profile")
+    if (( resume_step > 0 )); then
+        overrides+=("env.webshop.first_iteration=$(( resume_step + 1 ))")
+    fi
+fi
+if [[ -n "$stop_at" ]]; then
+    overrides+=("trainer.stop_at_update=$stop_at" trainer.keep_full_checkpoints=2)
+fi
+if (( resume_step > 0 )); then
+    overrides+=(trainer.resume_mode=resume_path "trainer.resume_from_path=$checkpoint")
 fi
 if [[ "$engine" == vllm ]]; then
     overrides+=(

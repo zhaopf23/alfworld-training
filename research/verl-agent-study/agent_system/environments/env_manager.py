@@ -694,7 +694,8 @@ def make_envs(config):
         base_args = dict(profile=profile)
         _envs = build_webshop_envs(
             config.env.seed, config.data.train_batch_size, group_n, is_train=True,
-            manifest=config.env.webshop.get("training_manifest"), **base_args,
+            manifest=config.env.webshop.get("training_manifest"),
+            first_iteration=config.env.webshop.get("first_iteration", 1), **base_args,
         )
         _val_envs = build_webshop_envs(
             config.env.seed + 1000, config.data.val_batch_size, 1, is_train=False, **base_args,

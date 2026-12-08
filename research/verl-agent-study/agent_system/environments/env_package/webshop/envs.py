@@ -8,7 +8,7 @@ from .client import WebShopClient, split_cases
 
 
 class WebshopEnvs:
-    def __init__(self, seed, env_num, group_n, profile, is_train, manifest):
+    def __init__(self, seed, env_num, group_n, profile, is_train, manifest, first_iteration=1):
         self.seed = seed
         self.env_num = env_num
         self.group_n = group_n
@@ -16,7 +16,9 @@ class WebshopEnvs:
         self.profile = profile
         self.split = "train" if is_train else "dev"
         self.rounds = None
-        self.index = 0
+        if first_iteration < 1 or (first_iteration != 1 and not manifest):
+            raise ValueError("A continued WebShop iteration requires a training manifest")
+        self.index = first_iteration - 1
         self.manifest = manifest
         self.client = None
         self.rng = random.Random(seed)
@@ -74,5 +76,5 @@ class WebshopEnvs:
             self.client = None
 
 
-def build_webshop_envs(seed, env_num, group_n, profile, is_train, manifest=None):
-    return WebshopEnvs(seed, env_num, group_n, profile, is_train, manifest)
+def build_webshop_envs(seed, env_num, group_n, profile, is_train, manifest=None, first_iteration=1):
+    return WebshopEnvs(seed, env_num, group_n, profile, is_train, manifest, first_iteration)

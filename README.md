@@ -22,6 +22,8 @@ model = PeftModel.from_pretrained(base, "weights/grpo/step2").eval()
 
 ## 复现训练与评测
 
+150 步双卡训练的分段提交、检查点和时长见 [长训交接](docs/long-training.md)。
+
 使用 Linux、Python 3.12、PyTorch 2.8、CUDA 12.8。environment.txt 是实机版本清单，含定制 FlashAttention，不能保证直接 pip 安装。需要可用的 .venv 和 TextWorld PDDL 规划器。仅在独立环境内对未修改的 TextWorld 1.7.0 包目录先用 patch --dry-run -p1 检查 patches/textworld.diff，再应用补丁，以复用规划器并支持关卡重载。
 
 把交接包的 Qwen 配置和分词器等放在 assets/Qwen2.5-1.5B-Instruct，游戏资源放在 work/alfworld，旧单卡数据放在 work/data/alfworld-pilot-16/text。使用相同版本以匹配关卡哈希。

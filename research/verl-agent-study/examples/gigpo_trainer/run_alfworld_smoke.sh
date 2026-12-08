@@ -95,4 +95,4 @@ python3 -m verl.trainer.main_ppo \
     trainer.total_epochs=1 \
     trainer.val_before_train=True \
     trainer.resume_mode=disable \
-    "$@" 2>&1 | tee "$OUTPUT_DIR/train.log"
+    "$@" 2>&1 | tee "${TRAIN_LOG:-$OUTPUT_DIR/train.log}"

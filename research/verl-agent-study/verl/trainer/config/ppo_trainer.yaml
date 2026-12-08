@@ -263,6 +263,7 @@ trainer:
   balance_batch: True
   total_epochs: 30
   total_training_steps: null
+  stop_at_update: null
   project_name: verl_examples
   experiment_name: gsm8k
   logger: [ 'console', 'wandb' ]
@@ -283,6 +284,7 @@ trainer:
   del_local_ckpt_after_load: False
   default_local_dir: checkpoints/${trainer.project_name}/${trainer.experiment_name}
   max_actor_ckpt_to_keep: null
+  keep_full_checkpoints: null
   max_critic_ckpt_to_keep: null
   # The timeout for ray worker group to wait for the register center to be ready
   ray_wait_register_center_timeout: 300
@@ -320,3 +322,4 @@ env:
   webshop:
     profile: small
     training_manifest: null
+    first_iteration: 1

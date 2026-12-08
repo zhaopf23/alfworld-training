@@ -1,8 +1,8 @@
-# 云端两步冒烟任务
+# 双卡实验任务
 
-下一次在已授权的双卡 Slurm 集群执行验证。先读 [双卡冒烟交接](docs/dual-gpu-smoke.md)，准备模型、数据和环境，再检查仓库根目录的 train.sbatch。
+六组双 RTX 4090 的两步冒烟已通过，结果见 [双卡冒烟实测](results/dual-gpu-smoke-2026-12-08/README.md)。下一阶段按 [150 步双卡长训](docs/long-training.md) 在云端执行。每个组合先校准到第 10 步，从完整检查点继续到第 150 步，再跑固定开发集。
 
-- **范围**覆盖 WebShop 1.5B、WebShop 7B、ALFWorld 7B。每组各跑一次 GRPO 和 GiGPO，使用同一随机种子、训练清单和固定开发集评测范围。
-- **环境**沿用 ALFWorld 的 GPU 训练环境和原有单卡入口。WebShop 模拟器使用独立的 Python 3.10 Conda 环境，准备入口为 tools/setup_webshop.sh。
-- **资源和参数**每个作业用单节点双卡，阵列以 %1 串行调度。7B 从本地或缓存加载，使用 TP=2、LoRA r=16 和 alpha=16、梯度检查点、去 padding、参数与优化器 offload、每卡 PPO micro-batch 1。生成显存比例默认 0.45。训练批大小、组大小、生成批大小和 PPO mini-batch 均应能被 2 整除。
-- **验收**先 dry-run，再用 UPDATES=2 提交。核对依赖错误和 OOM，逐组汇报两步耗时、每张卡的峰值显存、LoRA 保存情况及开发集评测是否跑通。用 tools/smoke_report.py matrix 核对同组清单。150 步长训由用户在看到实测结果后决定。
+- WebShop 1.5B、WebShop 7B、ALFWorld 7B 各运行 GRPO 和 GiGPO，配对使用种子 17、同一份训练清单和同一开发集。
+- 复用验证过的 ALFWorld GPU 环境、独立 WebShop Python 3.10 环境和本地模型。[两步冒烟交接](docs/dual-gpu-smoke.md)
+- 长训和最终评测使用 `train_long.sbatch`。先汇报校准每步耗时、两卡峰值、训练奖励和完整检查点状态。WebShop 7B 维持已通过的批量和长度，核对评分信号与显存余量后再进入后续阶段。
+- 150 步验收汇报完整检查点恢复、最终 LoRA 保存和重载、固定开发集结果及逐步耗时，按校准时长更新余下训练预算。
