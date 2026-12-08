@@ -137,11 +137,11 @@ def summarize(args):
     return 0 if passed else 1
 
 
-def estimate(directory, updates):
+def estimate(directory, updates, parallel_jobs):
     reports = sorted(directory.glob("*/report.json"))
     if not reports:
         raise ValueError(f"No smoke reports under {directory}")
-    total_hours = 0.0
+    estimates = []
     print("Case                        min/update  Train (h)  25% reserve included (h)")
     for path in reports:
         report = json.loads(path.read_text())
@@ -150,9 +150,18 @@ def estimate(directory, updates):
             raise ValueError(f"No valid update times in {path}")
         mean = statistics.mean(seconds)
         hours = mean * updates / 3600
-        total_hours += hours
+        estimates.append(hours)
         print(f"{report['case']:<27} {mean / 60:>10.2f} {hours:>10.1f} {hours * 1.25:>25.1f}")
+    total_hours = sum(estimates)
     print(f"{'All cases in series':<27} {'':>10} {total_hours:>10.1f} {total_hours * 1.25:>25.1f}")
+    if parallel_jobs > 1:
+        jobs = min(parallel_jobs, len(estimates))
+        loads = [0.0] * jobs
+        for hours in sorted(estimates, reverse=True):
+            slot = loads.index(min(loads))
+            loads[slot] += hours
+        elapsed = max(loads)
+        print(f"{jobs} concurrent dual-GPU jobs: about {elapsed:.1f} h when balanced, {elapsed * 1.25:.1f} h with reserve.")
 
 
 def main():
@@ -174,13 +183,14 @@ def main():
     report.add_argument("train_exit", type=int)
     timing = commands.add_parser("estimate")
     timing.add_argument("directory", type=Path, nargs="?", default=DEFAULT_REPORTS)
-    timing.add_argument("--updates", type=int, default=150)
+    timing.add_argument("--updates", type=int, default=20)
+    timing.add_argument("--parallel-jobs", type=int, default=1)
     args = parser.parse_args()
     try:
         if args.action == "estimate":
-            if args.updates < 1:
-                parser.error("updates must be positive")
-            estimate(args.directory, args.updates)
+            if args.updates < 1 or args.parallel_jobs < 1:
+                parser.error("updates and parallel jobs must be positive")
+            estimate(args.directory, args.updates, args.parallel_jobs)
         elif args.action == "prepare":
             prepare(args)
         else:

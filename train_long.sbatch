@@ -28,8 +28,8 @@ if [[ ! "$task" =~ ^[0-5]$ || ! "$phase" =~ ^(calibrate|train|eval)$ || ! "$labe
     echo "Use array index 0–5, LONG_PHASE=calibrate/train/eval and a LONG_RUN label." >&2
     exit 2
 fi
-if [[ "${GPUS:-2}" != 2 || "${UPDATES:-150}" != 150 ]]; then
-    echo "train_long.sbatch uses two GPUs and a 150-update schedule." >&2
+if [[ "${GPUS:-2}" != 2 ]]; then
+    echo "train_long.sbatch uses two GPUs per job." >&2
     exit 2
 fi
 
@@ -41,7 +41,13 @@ environment=${envs[$task]}
 method=${methods[$task]}
 seed=${SEED:-17}
 per_job=${UPDATES_PER_JOB:-${segments[$task]}}
-export MODEL_SIZE=${sizes[$task]} GPUS=2 UPDATES=150 CALIBRATION_UPDATES=10
+export MODEL_SIZE=${sizes[$task]} GPUS=2
+export UPDATES=${UPDATES:-20} CALIBRATION_UPDATES=${CALIBRATION_UPDATES:-5}
+if [[ ! "$UPDATES" =~ ^[1-9][0-9]*$ || ! "$CALIBRATION_UPDATES" =~ ^[1-9][0-9]*$ ]] ||
+    (( CALIBRATION_UPDATES > UPDATES )); then
+    echo "Use positive update counts with CALIBRATION_UPDATES at or below UPDATES." >&2
+    exit 2
+fi
 export TRAIN_DATA_SIZE=${TRAIN_DATA_SIZE:-4} GROUP_SIZE=${GROUP_SIZE:-2} VAL_DATA_SIZE=${VAL_DATA_SIZE:-2}
 export GEN_BATCH=${GEN_BATCH:-2} PPO_MINI_BATCH_SIZE=${PPO_MINI_BATCH_SIZE:-4}
 export ROLLOUT_GPU_MEMORY_UTILIZATION=${ROLLOUT_GPU_MEMORY_UTILIZATION:-0.45}

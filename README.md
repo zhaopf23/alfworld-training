@@ -22,7 +22,7 @@ model = PeftModel.from_pretrained(base, "weights/grpo/step2").eval()
 
 ## 复现训练与评测
 
-150 步双卡训练的分段提交、检查点和时长见 [长训交接](docs/long-training.md)。
+双卡短程训练的步数预算、并发作业、分段提交和检查点见 [训练交接](docs/long-training.md)。
 
 使用 Linux、Python 3.12、PyTorch 2.8、CUDA 12.8。environment.txt 是实机版本清单，含定制 FlashAttention，不能保证直接 pip 安装。需要可用的 .venv 和 TextWorld PDDL 规划器。仅在独立环境内对未修改的 TextWorld 1.7.0 包目录先用 patch --dry-run -p1 检查 patches/textworld.diff，再应用补丁，以复用规划器并支持关卡重载。
 
