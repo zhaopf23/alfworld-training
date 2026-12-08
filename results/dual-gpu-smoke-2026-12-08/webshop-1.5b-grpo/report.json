@@ -1,0 +1,82 @@
+{
+  "case": "webshop-1.5b-grpo",
+  "environment": "webshop",
+  "model": "1.5b",
+  "method": "grpo",
+  "seed": 17,
+  "job_id": "1937430",
+  "status": "passed",
+  "last_stage": "report",
+  "train_exit": 0,
+  "eval_exit": 0,
+  "oom_detected_in_logs": false,
+  "schedule_sha256": "adfd1b05914e67b3c3a2f269f2e7f19110b2ca5bb346706e2ff4604b550d1d54",
+  "updates": [
+    {
+      "update": 1,
+      "seconds": 390.85625993460417,
+      "timing": {
+        "gen": 306.268199801445,
+        "reward": 0.038012195378541946,
+        "old_log_prob": 17.593605525791645,
+        "ref": 8.344548244029284,
+        "adv": 0.012648921459913254,
+        "update_actor": 57.182632591575384,
+        "dump_rollout_generations": 0.060027167201042175,
+        "save_checkpoint": 1.3458152450621128,
+        "step": 390.85625993460417
+      }
+    },
+    {
+      "update": 2,
+      "seconds": 451.5406691879034,
+      "timing": {
+        "gen": 362.39820689707994,
+        "reward": 0.03752865642309189,
+        "old_log_prob": 17.88366137817502,
+        "ref": 8.738617923110723,
+        "adv": 0.014235660433769226,
+        "update_actor": 61.110225819051266,
+        "dump_rollout_generations": 0.05964978411793709,
+        "save_checkpoint": 1.2856593802571297,
+        "step": 451.5406691879034
+      }
+    }
+  ],
+  "gpu_peak_sample_interval_seconds": 1,
+  "gpu_peaks": {
+    "gpu_0": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 22966,
+      "total_mib": 24564
+    },
+    "gpu_1": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 19918,
+      "total_mib": 24564
+    }
+  },
+  "adapters": {
+    "1": {
+      "saved": true,
+      "finite": true,
+      "tensors": 392,
+      "r": 16,
+      "alpha": 16,
+      "sha256": "c0d0e3d00c21ff401e85087cd3d26cdb13d8f2876249e0352a110c0d9537a02f"
+    },
+    "2": {
+      "saved": true,
+      "finite": true,
+      "tensors": 392,
+      "r": 16,
+      "alpha": 16,
+      "sha256": "9ad45debef97b7dbea262d814b95b80756b9e156038da0916e0832ade04be2bb"
+    }
+  },
+  "development": {
+    "games": 2,
+    "won": 0,
+    "mean_task_score": 0.0
+  }
+}

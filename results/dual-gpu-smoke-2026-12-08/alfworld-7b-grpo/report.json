@@ -1,0 +1,87 @@
+{
+  "case": "alfworld-7b-grpo",
+  "environment": "alfworld",
+  "model": "7b",
+  "method": "grpo",
+  "seed": 17,
+  "job_id": "1936515",
+  "status": "passed",
+  "last_stage": "report",
+  "train_exit": 0,
+  "eval_exit": 0,
+  "oom_detected_in_logs": false,
+  "schedule_sha256": "3d76b893b993b57243c5c05ac4f5cc774dde0fd348cffedf4182dd504e405cc3",
+  "updates": [
+    {
+      "update": 1,
+      "seconds": 2793.3724472001195,
+      "timing": {
+        "gen": 1976.2220222502947,
+        "reward": 0.19841085746884346,
+        "old_log_prob": 185.0729556195438,
+        "ref": 129.73583630472422,
+        "adv": 0.05918314680457115,
+        "update_actor": 498.9634980149567,
+        "dump_rollout_generations": 0.13345703855156898,
+        "save_checkpoint": 2.8978386968374252,
+        "step": 2793.3724472001195
+      }
+    },
+    {
+      "update": 2,
+      "seconds": 2571.727944690734,
+      "timing": {
+        "gen": 1885.5703461281955,
+        "reward": 0.07808203250169754,
+        "old_log_prob": 152.0011057406664,
+        "ref": 103.29251862689853,
+        "adv": 0.04060451313853264,
+        "update_actor": 427.36556451022625,
+        "dump_rollout_generations": 0.1083269976079464,
+        "save_checkpoint": 3.236601762473583,
+        "step": 2571.727944690734
+      }
+    }
+  ],
+  "gpu_peak_sample_interval_seconds": 1,
+  "gpu_peaks": {
+    "gpu_0": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 23456,
+      "total_mib": 24564
+    },
+    "gpu_1": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 23786,
+      "total_mib": 24564
+    }
+  },
+  "adapters": {
+    "1": {
+      "saved": true,
+      "finite": true,
+      "tensors": 392,
+      "r": 16,
+      "alpha": 16,
+      "sha256": "d31e28a147c20d94cf5637d4f2c24fadbbc1bb28b65a5ab89878634b00e08f5d"
+    },
+    "2": {
+      "saved": true,
+      "finite": true,
+      "tensors": 392,
+      "r": 16,
+      "alpha": 16,
+      "sha256": "1d5f3bf14fe4316271d91c24c4147bbb2f273b25e24e56c8d0052d95f4f2e873"
+    }
+  },
+  "development": {
+    "games": 2,
+    "won": 1,
+    "families": {
+      "look_at_obj_in_light": {
+        "won": 1,
+        "games": 2
+      }
+    }
+  }
+}

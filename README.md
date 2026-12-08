@@ -18,6 +18,8 @@ base = AutoModelForCausalLM.from_pretrained(
 model = PeftModel.from_pretrained(base, "weights/grpo/step2").eval()
 ```
 
+[查看 2026 年 12 月双卡验证结果](results/dual-gpu-smoke-2026-12-08/README.md)
+
 ## 复现训练与评测
 
 使用 Linux、Python 3.12、PyTorch 2.8、CUDA 12.8。environment.txt 是实机版本清单，含定制 FlashAttention，不能保证直接 pip 安装。需要可用的 .venv 和 TextWorld PDDL 规划器。仅在独立环境内对未修改的 TextWorld 1.7.0 包目录先用 patch --dry-run -p1 检查 patches/textworld.diff，再应用补丁，以复用规划器并支持关卡重载。
