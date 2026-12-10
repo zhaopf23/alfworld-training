@@ -1,0 +1,183 @@
+{
+  "captured_at": "2026-12-10T10:52:26+08:00",
+  "code_commit": "ef5b2248e1a98b04072d8ab4681c6b951b287dfa",
+  "runs": {
+    "alfworld-1.5b-seed17": {
+      "grpo": {
+        "1945212.K4vv3M": {
+          "updates": [
+            1,
+            2
+          ],
+          "status": "passed"
+        },
+        "1945786.8HgUwE": {
+          "updates": [],
+          "status": "incomplete_or_failed"
+        },
+        "1952365.ZGMuaq": {
+          "updates": [
+            5
+          ],
+          "status": "passed"
+        },
+        "1952366.eqH6ds": {
+          "updates": [
+            3,
+            4
+          ],
+          "status": "passed"
+        },
+        "1953753.D3bJf6": {
+          "updates": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "gigpo": {
+        "1945156.PhjKZf": {
+          "updates": [
+            1,
+            2
+          ],
+          "status": "passed"
+        },
+        "1945157.cQO0iK": {
+          "updates": [],
+          "status": "incomplete_or_failed"
+        },
+        "1952364.R8qPKS": {
+          "updates": [
+            3,
+            4
+          ],
+          "status": "passed"
+        }
+      }
+    },
+    "alfworld-1.5b-seed17-single": {
+      "grpo": {
+        "1954531.J1CKhf": {
+          "updates": [],
+          "status": "incomplete_or_failed"
+        }
+      },
+      "gigpo": {
+        "1954538.FSxxbG": {
+          "updates": [],
+          "status": "incomplete_or_failed"
+        }
+      }
+    },
+    "alfworld-1.5b-seed17-single-retry": {
+      "grpo": {
+        "1956752.CX4Bfk": {
+          "updates": [
+            5
+          ],
+          "status": "passed"
+        },
+        "1956753.fnAH8Q": {
+          "updates": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "status": "passed"
+        },
+        "1956754.xrUrG8": {
+          "updates": [
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      },
+      "gigpo": {
+        "1956759.7ZEtWA": {
+          "updates": [
+            5
+          ],
+          "status": "passed"
+        },
+        "1956760.h8fIYX": {
+          "updates": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "status": "passed"
+        },
+        "1956761.Y4Lznw": {
+          "updates": [
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      }
+    }
+  },
+  "methods": {
+    "grpo": {
+      "checkpoint": 25,
+      "last_logged_update": 29,
+      "weights_path": "weights/alfworld-1.5b-single-2026-12-10/grpo/step25",
+      "weights_sha256": "640686099def9e22d54433b97739b3afd922d18d14812fe7543117ca27db52ca",
+      "file_size": 73911080,
+      "single_gpu_updates": 25,
+      "mean_step_seconds": 1919.2720610950316
+    },
+    "gigpo": {
+      "checkpoint": 25,
+      "last_logged_update": 29,
+      "weights_path": "weights/alfworld-1.5b-single-2026-12-10/gigpo/step25",
+      "weights_sha256": "951fee134d903c891e72a42bfbf3234a98f370049961f5f180c98abaee89ced1",
+      "file_size": 73911080,
+      "single_gpu_updates": 25,
+      "mean_step_seconds": 1925.676957267524
+    }
+  },
+  "development_evaluated": false,
+  "training_schedule_sha256": "512e1e2bf0224be3e728e251944d5001ca5d45d214bba934813923ad6e226890"
+}

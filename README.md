@@ -20,6 +20,8 @@ model = PeftModel.from_pretrained(base, "weights/grpo/step2").eval()
 
 [查看 2026 年 12 月双卡验证结果](results/dual-gpu-smoke-2026-12-08/README.md)
 
+[查看 ALFWorld 1.5B 单卡训练快照与 LoRA 权重](results/alfworld-1.5b-single-2026-12-10/README.md)
+
 ## 复现训练与评测
 
 首批 150 步训练及各检查点的固定开发集评测见 [训练与学习曲线交接](docs/long-training.md)。

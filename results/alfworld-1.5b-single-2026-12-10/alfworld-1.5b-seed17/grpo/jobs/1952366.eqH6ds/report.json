@@ -1,0 +1,107 @@
+{
+  "environment": "alfworld",
+  "model": "1.5b",
+  "method": "grpo",
+  "seed": 17,
+  "model_path": "[server]/Qwen2.5-1.5B-Instruct",
+  "schedule_sha256": "512e1e2bf0224be3e728e251944d5001ca5d45d214bba934813923ad6e226890",
+  "development_manifest_sha256": "5a9d40928271c8cf94b0af255d4064ab0f20dd3e6945f3a190b35da624fe0f5a",
+  "configuration": {
+    "UPDATES": "150",
+    "CALIBRATION_UPDATES": "5",
+    "TRAIN_DATA_SIZE": "4",
+    "GROUP_SIZE": "2",
+    "VAL_DATA_SIZE": "2",
+    "GEN_BATCH": "2",
+    "PPO_MINI_BATCH_SIZE": "4",
+    "MAX_ENV_STEPS": "50",
+    "MAX_PROMPT_LENGTH": "2048",
+    "MAX_RESPONSE_LENGTH": "512",
+    "ROLLOUT_GPU_MEMORY_UTILIZATION": "0.45",
+    "WEBSHOP_PROFILE": "small",
+    "SAVE_FREQ": "5",
+    "LONG_EVAL_CASES": "20"
+  },
+  "case": "alfworld-1.5b-grpo",
+  "status": "passed",
+  "resume_from_update": 2,
+  "requested_end_update": 4,
+  "latest_checkpoint": 4,
+  "train_exit": 0,
+  "oom_detected_in_logs": false,
+  "gpu_peaks": {
+    "gpu_0": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 20220,
+      "total_mib": 24564
+    },
+    "gpu_1": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 20784,
+      "total_mib": 24564
+    }
+  },
+  "min_sampled_free_mib": 3780,
+  "max_episode_reward": 0.0,
+  "metrics_error": null,
+  "checkpoint_error": null,
+  "adapter": {
+    "saved": true,
+    "finite": true,
+    "tensors": 392,
+    "r": 16,
+    "alpha": 16,
+    "sha256": "f46b827de275fc41a86840af87cd9071e9a70cf0694924bde0b69c593b1d0f35"
+  },
+  "updates": [
+    {
+      "update": 3,
+      "seconds": 1861.292738739401,
+      "timing": {
+        "gen": 1472.2113725729287,
+        "reward": 0.10578596964478493,
+        "old_log_prob": 82.69395685940981,
+        "ref": 29.555322401225567,
+        "adv": 0.06435169652104378,
+        "update_actor": 276.47196294367313,
+        "dump_rollout_generations": 0.1346164010465145,
+        "step": 1861.292738739401
+      },
+      "episode_reward": {
+        "min": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "advantages": {
+        "min": -9.899009704589844,
+        "max": 0.20309065282344818
+      },
+      "max_episode_length": 50.0
+    },
+    {
+      "update": 4,
+      "seconds": 1834.7865858972073,
+      "timing": {
+        "gen": 1442.361937046051,
+        "reward": 0.10084568709135056,
+        "old_log_prob": 78.2146093994379,
+        "ref": 29.67232221737504,
+        "adv": 0.059279244393110275,
+        "update_actor": 276.439783424139,
+        "dump_rollout_generations": 0.1341603547334671,
+        "save_checkpoint": 7.75701329857111,
+        "step": 1834.7865858972073
+      },
+      "episode_reward": {
+        "min": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "advantages": {
+        "min": -6.964417457580566,
+        "max": 0.2933950424194336
+      },
+      "max_episode_length": 50.0
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "JobID": "1945156_6",
+    "JobName": "llm-long",
+    "State": "COMPLETED",
+    "Elapsed": "01:14:10",
+    "Start": "2026-12-08T23:58:16",
+    "End": "2026-12-09T01:12:26",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1945156_7",
+    "JobName": "llm-long",
+    "State": "COMPLETED",
+    "Elapsed": "01:01:34",
+    "Start": "2026-12-09T01:12:32",
+    "End": "2026-12-09T02:14:06",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1945157_6",
+    "JobName": "llm-long",
+    "State": "FAILED",
+    "Elapsed": "00:29:32",
+    "Start": "2026-12-09T02:14:35",
+    "End": "2026-12-09T02:44:07",
+    "ExitCode": "1:0"
+  },
+  {
+    "JobID": "1945157_7",
+    "JobName": "llm-long",
+    "State": "FAILED",
+    "Elapsed": "00:26:45",
+    "Start": "2026-12-09T02:44:37",
+    "End": "2026-12-09T03:11:22",
+    "ExitCode": "1:0"
+  },
+  {
+    "JobID": "1952364_6",
+    "JobName": "llm-long",
+    "State": "COMPLETED",
+    "Elapsed": "01:05:41",
+    "Start": "2026-12-09T08:44:38",
+    "End": "2026-12-09T09:50:19",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1952364_7",
+    "JobName": "llm-long",
+    "State": "COMPLETED",
+    "Elapsed": "01:04:38",
+    "Start": "2026-12-09T09:50:19",
+    "End": "2026-12-09T10:54:57",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1952365_6",
+    "JobName": "llm-long",
+    "State": "COMPLETED",
+    "Elapsed": "00:39:18",
+    "Start": "2026-12-09T10:54:57",
+    "End": "2026-12-09T11:34:15",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1952365_7",
+    "JobName": "llm-long",
+    "State": "CANCELLED by 5107",
+    "Elapsed": "00:00:00",
+    "Start": "None",
+    "End": "2026-12-09T13:17:21",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1953753_6",
+    "JobName": "alf15-grpo-25",
+    "State": "CANCELLED by 5107",
+    "Elapsed": "02:37:18",
+    "Start": "2026-12-09T11:34:15",
+    "End": "2026-12-09T14:11:33",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1954531_6",
+    "JobName": "alf15s-grpo-5",
+    "State": "FAILED",
+    "Elapsed": "00:34:21",
+    "Start": "2026-12-09T14:11:48",
+    "End": "2026-12-09T14:46:09",
+    "ExitCode": "1:0"
+  },
+  {
+    "JobID": "1954538_7",
+    "JobName": "alf15s-gigpo-5",
+    "State": "FAILED",
+    "Elapsed": "00:34:50",
+    "Start": "2026-12-09T14:11:48",
+    "End": "2026-12-09T14:46:38",
+    "ExitCode": "1:0"
+  },
+  {
+    "JobID": "1956752_6",
+    "JobName": "alf15s-grpo-5-retry",
+    "State": "COMPLETED",
+    "Elapsed": "00:36:50",
+    "Start": "2026-12-09T20:58:54",
+    "End": "2026-12-09T21:35:44",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1956753_6",
+    "JobName": "alf15s-grpo-25-retry",
+    "State": "COMPLETED",
+    "Elapsed": "10:40:25",
+    "Start": "2026-12-09T21:35:55",
+    "End": "2026-12-10T08:16:20",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1956754_6",
+    "JobName": "alf15s-grpo-50-retry",
+    "State": "RUNNING",
+    "Elapsed": "02:36:06",
+    "Start": "2026-12-10T08:16:20",
+    "End": "Unknown",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1956759_7",
+    "JobName": "alf15s-gigpo-5-retry",
+    "State": "COMPLETED",
+    "Elapsed": "00:37:15",
+    "Start": "2026-12-09T20:58:54",
+    "End": "2026-12-09T21:36:09",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1956760_7",
+    "JobName": "alf15s-gigpo-25-retry",
+    "State": "COMPLETED",
+    "Elapsed": "10:35:53",
+    "Start": "2026-12-09T21:36:26",
+    "End": "2026-12-10T08:12:19",
+    "ExitCode": "0:0"
+  },
+  {
+    "JobID": "1956761_7",
+    "JobName": "alf15s-gigpo-50-retry",
+    "State": "RUNNING",
+    "Elapsed": "02:40:06",
+    "Start": "2026-12-10T08:12:20",
+    "End": "Unknown",
+    "ExitCode": "0:0"
+  }
+]
