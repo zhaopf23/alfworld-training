@@ -47,3 +47,5 @@ done
 ## 来源与发布
 
 research/verl-agent-study 是交接项目的 ALFWorld 源码子集，基线提交 20bd331bdbc9026a5668e11362178e10ab7400c8，含交接版本改动和服务器适配。保留上游 LICENSE、Notice.txt 和各子项目许可。Qwen 许可见 licenses。启动脚本和适配器基座路径已做可移植化修改。公开前请确认交接代码、适配器及清单的再分发权限。
+
+> [下载 ALFWorld 1.5B 第 50 步最终 LoRA 权重（GRPO、GiGPO）](weights/alfworld-1.5b-single-2026-12-10/README.md)
