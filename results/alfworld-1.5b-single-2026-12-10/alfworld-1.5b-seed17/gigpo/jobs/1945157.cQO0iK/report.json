@@ -1,0 +1,50 @@
+{
+  "environment": "alfworld",
+  "model": "1.5b",
+  "method": "gigpo",
+  "seed": 17,
+  "model_path": "[server]/Qwen2.5-1.5B-Instruct",
+  "schedule_sha256": "512e1e2bf0224be3e728e251944d5001ca5d45d214bba934813923ad6e226890",
+  "development_manifest_sha256": "5a9d40928271c8cf94b0af255d4064ab0f20dd3e6945f3a190b35da624fe0f5a",
+  "configuration": {
+    "UPDATES": "150",
+    "CALIBRATION_UPDATES": "5",
+    "TRAIN_DATA_SIZE": "4",
+    "GROUP_SIZE": "2",
+    "VAL_DATA_SIZE": "2",
+    "GEN_BATCH": "2",
+    "PPO_MINI_BATCH_SIZE": "4",
+    "MAX_ENV_STEPS": "50",
+    "MAX_PROMPT_LENGTH": "2048",
+    "MAX_RESPONSE_LENGTH": "512",
+    "ROLLOUT_GPU_MEMORY_UTILIZATION": "0.45",
+    "WEBSHOP_PROFILE": "small",
+    "SAVE_FREQ": "5",
+    "LONG_EVAL_CASES": "20"
+  },
+  "case": "alfworld-1.5b-gigpo",
+  "status": "incomplete_or_failed",
+  "resume_from_update": 2,
+  "requested_end_update": 4,
+  "latest_checkpoint": 2,
+  "train_exit": 1,
+  "oom_detected_in_logs": false,
+  "gpu_peaks": {
+    "gpu_0": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 11328,
+      "total_mib": 24564
+    },
+    "gpu_1": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 11328,
+      "total_mib": 24564
+    }
+  },
+  "min_sampled_free_mib": 13236,
+  "max_episode_reward": null,
+  "metrics_error": null,
+  "checkpoint_error": null,
+  "adapter": {},
+  "updates": []
+}

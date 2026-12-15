@@ -1,0 +1,2 @@
+640686099def9e22d54433b97739b3afd922d18d14812fe7543117ca27db52ca  weights/alfworld-1.5b-single-2026-12-10/grpo/step25/adapter_model.safetensors
+951fee134d903c891e72a42bfbf3234a98f370049961f5f180c98abaee89ced1  weights/alfworld-1.5b-single-2026-12-10/gigpo/step25/adapter_model.safetensors

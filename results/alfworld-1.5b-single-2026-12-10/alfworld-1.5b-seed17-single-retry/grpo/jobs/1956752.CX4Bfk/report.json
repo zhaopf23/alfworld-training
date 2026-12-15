@@ -1,0 +1,84 @@
+{
+  "environment": "alfworld",
+  "model": "1.5b",
+  "method": "grpo",
+  "seed": 17,
+  "model_path": "[server]/Qwen2.5-1.5B-Instruct",
+  "schedule_sha256": "512e1e2bf0224be3e728e251944d5001ca5d45d214bba934813923ad6e226890",
+  "development_manifest_sha256": "5a9d40928271c8cf94b0af255d4064ab0f20dd3e6945f3a190b35da624fe0f5a",
+  "configuration": {
+    "UPDATES": "150",
+    "CALIBRATION_UPDATES": "5",
+    "TRAIN_DATA_SIZE": "4",
+    "GROUP_SIZE": "2",
+    "VAL_DATA_SIZE": "2",
+    "GEN_BATCH": "2",
+    "PPO_MINI_BATCH_SIZE": "4",
+    "MAX_ENV_STEPS": "50",
+    "MAX_PROMPT_LENGTH": "2048",
+    "MAX_RESPONSE_LENGTH": "512",
+    "ROLLOUT_GPU_MEMORY_UTILIZATION": "0.45",
+    "WEBSHOP_PROFILE": "small",
+    "SAVE_FREQ": "5",
+    "LONG_EVAL_CASES": "20",
+    "GPUS": "1",
+    "engine": "hf",
+    "allocator": "expandable_segments:True",
+    "compile_entropy": "True",
+    "warm_start_step": "4",
+    "warm_start_adapter_sha256": "f46b827de275fc41a86840af87cd9071e9a70cf0694924bde0b69c593b1d0f35"
+  },
+  "case": "alfworld-1.5b-grpo",
+  "status": "passed",
+  "resume_from_update": 4,
+  "requested_end_update": 5,
+  "latest_checkpoint": 5,
+  "train_exit": 0,
+  "oom_detected_in_logs": false,
+  "gpu_peaks": {
+    "gpu_0": {
+      "name": "NVIDIA GeForce RTX 4090",
+      "peak_mib": 23306,
+      "total_mib": 24564
+    }
+  },
+  "min_sampled_free_mib": 1258,
+  "max_episode_reward": 10.0,
+  "metrics_error": null,
+  "checkpoint_error": null,
+  "adapter": {
+    "saved": true,
+    "finite": true,
+    "tensors": 392,
+    "r": 16,
+    "alpha": 16,
+    "sha256": "81c8120a05e813b60f4ee600769643597576470181af4bf499462c3c76797126"
+  },
+  "updates": [
+    {
+      "update": 5,
+      "seconds": 2021.191681663011,
+      "timing": {
+        "gen": 1809.1838871359942,
+        "reward": 0.10193843298475258,
+        "old_log_prob": 31.941287729976466,
+        "ref": 20.53926082397811,
+        "adv": 0.060757837985875085,
+        "update_actor": 149.60579646599945,
+        "dump_rollout_generations": 0.16086385599919595,
+        "save_checkpoint": 9.557083348016022,
+        "step": 2021.191681663011
+      },
+      "episode_reward": {
+        "min": 0.0,
+        "mean": 1.25,
+        "max": 10.0
+      },
+      "advantages": {
+        "min": -4.874175548553467,
+        "max": 0.9977533221244812
+      },
+      "max_episode_length": 50.0
+    }
+  ]
+}
