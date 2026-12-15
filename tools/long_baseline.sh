@@ -159,7 +159,7 @@ fi
 
 export DATA_ROOT=${DATA_ROOT:-"$ALF_WORK/data/alfworld-pilot-16"}
 export SKIP_DATA_PREPARE=1
-if [[ "$environment" == webshop ]] || (( train != 16 )); then
+if [[ "$environment" == webshop || "${ALF_PREPARE_TEXT_BATCH:-0}" == 1 ]] || (( train != 16 )); then
     export DATA_ROOT="$OUTPUT_DIR/data"
     if (( resume_step == 0 )); then
         python3 "$bundle/tools/prepare_text_batch.py" "$DATA_ROOT/text" "$train" "$val"
@@ -180,7 +180,7 @@ overrides=(
 )
 if [[ "$environment" == alfworld ]]; then
     overrides+=(
-        "env.alfworld.trace_dir=$OUTPUT_DIR/traces" "+env.alfworld.training_manifest=$OUTPUT_DIR/schedule.json"
+        "env.alfworld.trace_dir=${ALFWORLD_TRACE_DIR:-$OUTPUT_DIR/traces}" "+env.alfworld.training_manifest=$OUTPUT_DIR/schedule.json"
         "+env.alfworld.first_iteration=$(( resume_step + 1 ))" env.alfworld.sort_train_games=True
     )
 else
@@ -188,6 +188,9 @@ else
     if (( resume_step > 0 )); then
         overrides+=("env.webshop.first_iteration=$(( resume_step + 1 ))")
     fi
+fi
+if [[ -n "${ALF_COMPILE_ENTROPY:-}" ]]; then
+    overrides+=("actor_rollout_ref.actor.use_torch_compile=$ALF_COMPILE_ENTROPY")
 fi
 if [[ -n "$stop_at" ]]; then
     overrides+=("trainer.stop_at_update=$stop_at" trainer.keep_full_checkpoints=2)

@@ -26,7 +26,7 @@ def write_json(path, data):
     pending.replace(path)
 
 
-def checkpoint_step(run, target):
+def checkpoint_step(run, target, world_size=2):
     train = run / "train"
     root = train / "checkpoints"
     tracker = root / "latest_checkpointed_iteration.txt"
@@ -39,9 +39,9 @@ def checkpoint_step(run, target):
     checkpoint = root / name
     files = [checkpoint / "data.pt", train / "adapters" / name / "adapter_model.safetensors",
              train / "adapters" / name / "adapter_config.json"]
-    for rank in range(2):
+    for rank in range(world_size):
         for state in ("model", "optim", "extra_state"):
-            files.append(checkpoint / "actor" / f"{state}_world_size_2_rank_{rank}.pt")
+            files.append(checkpoint / "actor" / f"{state}_world_size_{world_size}_rank_{rank}.pt")
     missing = [str(path) for path in files if not path.is_file() or path.stat().st_size == 0]
     if missing:
         raise ValueError(f"Incomplete full checkpoint at update {step}: {', '.join(missing)}")
