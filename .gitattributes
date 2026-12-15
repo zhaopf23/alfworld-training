@@ -1,0 +1,2 @@
+* text=auto eol=lf
+weights/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
