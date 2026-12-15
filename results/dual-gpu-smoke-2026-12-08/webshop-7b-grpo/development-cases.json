@@ -1,0 +1,14 @@
+[
+  {
+    "goal_id": 3,
+    "won": false,
+    "task_score": 0.0,
+    "step_count": 15
+  },
+  {
+    "goal_id": 5,
+    "won": false,
+    "task_score": 0.0,
+    "step_count": 15
+  }
+]
