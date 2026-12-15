@@ -69,7 +69,8 @@ class Simulator:
                 raise ValueError(f"Reset returned a different task for {goal_id}")
             obs.append(text)
             infos.append({
-                **case, "available_actions": env.get_available_actions(), "won": False, "task_score": 0.0,
+                **case, "instruction": env.instruction_text,
+                "available_actions": env.get_available_actions(), "won": False, "task_score": 0.0,
             })
         self.rows = list(zip(obs, [0.0] * len(obs), [False] * len(obs), infos))
         return obs, infos
