@@ -7,6 +7,7 @@
 | ALFWorld Clean → Pick Two | 下一轮实验，每次更新 16 个不同 Clean 开局，每个开局 8 条轨迹 | [实验方案](docs/clean-transfer.md) · [训练与评测](tools/clean_transfer.py) |
 | ALFWorld 1.5B 混合任务 | GRPO 和 GiGPO 各保留 Step 25、50 | [训练记录](results/alfworld-1.5b-single-2026-12-10/) · [4 份权重](weights/alfworld-1.5b-single-2026-12-10/) |
 | WebShop 1.5B GRPO | Step 20 后分两路续训，分别保存至 Step 24 和 27 | [训练手册](webshop/) · [续训计划](webshop/WebShop-GRPO-Step20.md) · [19 份权重](weights/webshop-1.5b-grpo-2026-12-15/) |
+| WebShop 1.5B GRPO 续训 | 从 Step 27 续训至 150 | [训练曲线、逐步指标与检查点](results/webshop-grpo-150/) · [关键权重](weights/webshop-grpo-150/) |
 | 双卡与 7B | 已做短程验证，7B 正式训练待开展 | [环境准备](docs/dual-gpu-smoke.md) · [实测结果](results/dual-gpu-smoke-2026-12-08/) · [长训计划](docs/long-training.md) |
 
 ## 开始实验
@@ -17,10 +18,10 @@
 
 ## 下载并校验 LoRA
 
-安装 Git LFS，并在仓库根目录运行以下命令。校验工具需要 Python 3.11 或以上版本。
+完整检查点占用数 GB。只需权重时，克隆前设置 `GIT_LFS_SKIP_SMUDGE=1`，克隆后取消该变量。安装 Git LFS，并在仓库根目录运行以下命令。校验工具需要 Python 3.11 或以上版本。
 
 ```bash
-git lfs pull
+git lfs pull --include="weights/**"
 python verify.py
 ```
 

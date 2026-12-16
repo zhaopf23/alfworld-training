@@ -1,0 +1,8 @@
+{
+  "step": 150,
+  "stable": 125,
+  "watch": 1,
+  "candidate": null,
+  "next": null,
+  "reason": "main endpoint"
+}

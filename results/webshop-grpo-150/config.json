@@ -1,0 +1,43 @@
+{
+  "method": "grpo",
+  "seed": 17,
+  "profile": "small",
+  "base": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "schedule": "7f6aabe6ba47f6c9d1cb2e43e3fc19367da1ea7856d4eb5fd87a94be4a9edc85",
+  "limit": 2048,
+  "batch": 2,
+  "world": 1,
+  "groups": 16,
+  "samples": 8,
+  "torch": "2.8.0+cu128",
+  "code": {
+    "train.py": "e8add6dffccddccfe6a721d47a3c0c50f341e086115cbfedfad602317fe5a93e",
+    "protocol.py": "26c52411b8b843201520169e079b67127723e53ef84141a767b6ddee9f663ec7",
+    "policy.py": "1f148b502caaab16ebcbbbe4f2ddc71040c5672a3e4c17f7c2fa540186d20394"
+  },
+  "plan": "48377b281aa0ff11d4bd5c1170e2d7bd979ee361",
+  "max_step": 150,
+  "parent_signature": "f23ed511c208e0a6a959ecbeeb53de890996cb60ffd238c6776c48913838fced",
+  "parent_sha256": "43917a19c64ced19a2b244583ac4ba57adcf659dad225f2b27668757e19d4e8c",
+  "lr": 2.5e-06,
+  "lr_from": 21,
+  "kl_weight": 0.01,
+  "kl_limits": [
+    0.25,
+    0.48,
+    1.2
+  ],
+  "lr_scale": "min(1,(.48/kl)^3) from 54",
+  "panel_limits": [
+    0.02,
+    0.05
+  ],
+  "recovery_files": {
+    "gates.py": "7df18461e7b1169f9597829ff366e4d4cee279ad6b3f5c25dadf9dbbb91e12c4",
+    "recovery.py": "aaf5ce6f6dc18a24782f0c9595267d649c4c2b4a98f127bc5cd6878605b0c247",
+    "launch.py": "d89b809ba8c702776c04cc58ef744d486d3ed453428552351d7966df8ca7fb2c"
+  },
+  "import_step": 100,
+  "import_signature": "ca60e46d3dd63a02f0f2d54f825ca94314015a01463e8b1a0f1c29caa807a6a2",
+  "import_hash": "eaf3914f08fd1771a1a9d8b64ad346c082c9064f292aec4825462e728192809d"
+}

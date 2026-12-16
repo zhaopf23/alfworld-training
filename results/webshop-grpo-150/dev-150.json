@@ -1,0 +1,3106 @@
+{
+  "summary": {
+    "step": 150,
+    "games": 128,
+    "won": 3,
+    "success_rate": 0.0234375,
+    "mean_task_score": 0.36960565476190477,
+    "buy_rate": 0.78125,
+    "mean_turns": 6.03125,
+    "delta_score": 0.3656529017857143,
+    "low95": 0.3106538318452381,
+    "high95": 0.42134486607142857,
+    "delta_wins": 3
+  },
+  "rows": [
+    {
+      "id": 5265,
+      "score": 0.8,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction alcohol free long lasting men s fragrance natural ingredients scent muk mub abyad aini bak amboud]",
+        "click[b089vwzb64]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "dddf29a0d537833d450cae2cc55d490ec8b62e1335b63ceb84182869e3cc58e0",
+        "949fdaa82f670c1e52c7224f542afa46ee71a61892594ee7f4eee6171d109f22",
+        "1d09ab315b4a9724b75ebc4754f543bb707e6008924e9bc918cd6bd05483ee53"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2545,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction teeth whitening easy use children s dental care color k]",
+        "click[b09q55jlcs]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "fbf5c5fc3314d19d8658e5e519282c96a62451a51dd40f4f252360090c090eed",
+        "2a3f01368e485558b58239a56ab846dad561f1dba6447e6e2b643860e6625cc0",
+        "2c08928255cea7684ca76e47a38a76c9f4e292f630709c01c34f76768b6ae2b8"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1199,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction slim fit straight leg men s pants elastic waist long sleeve relaxed fit everyday wear color green]",
+        "click[b09qcvcyvy]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "0f2f7cf07b99f0f9b22240f877137fbbdf4137b37728e44a78b0b4651b14b3a8",
+        "fd7ed3415c73e327520e05fd68da807d8eaa9f25d2da57620cfcf2e7ea03f5bd",
+        "ffd1e193a15bc975aa190e40ff12aa1f1f774f84254b2f41ad33f3e147c28a08",
+        "fd7ed3415c73e327520e05fd68da807d8eaa9f25d2da57620cfcf2e7ea03f5bd",
+        "6451b1274eadb8a8fd36b87f9cb12cad42aeb25694c1945c9c8931fe7fccef64",
+        "4f169cc3e68473d377d66ff6fd50f32ce7dc9ab86a9964a7156dd92d570bd1f5",
+        "b2efea91f54bed9dd15d6aeea18f670d78ef542721e7ab10bf67aab6faf4e232"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1837,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 black size]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "ba44845f2235870c8910ad5a86fb032bec2ebaf97b40079807fd9ffaffead598",
+        "66fb47fdf4ff943296ae50d51204ce0b1bd673e7092bef0ca6d3efca00cc9f15",
+        "16f6a47ebd48e67aa5f8a1f56e1014d07ca246a35e2b823f91d7c43185f30b9f",
+        "8d53e195a1b3f6b16e9cc0942e149bd8b3c931b100f66f118ef9a5eed18c7309",
+        "50ac1701f183ba1b3bc7ef6568051853ca4c9da6dfe917ed263d49c4fd5c9896",
+        "badf471dd0400991e954f4b44ae8822f88c07a5a1e5a953136b37bdafab960b0",
+        "1eaf4ecff3350726356bbf5276036367b97b6d6ff417e832568de51c900b304e",
+        "eae67df616ef5a24df64bbcb5a094663ca52109f73899dcc1b4814fb5c7414d1",
+        "f61081aa9324447d6cf56fbd03be374351a29923ce48e7a2e5528a63bb302a93",
+        "fdb72f37faf9a05c5d75711d2d972839aad58da304aeb1edf8b7f310a02a30e9",
+        "19f45dd045bf015f2ff1c561964190a5dc570808494f2a449745dd43501f5a56",
+        "6ac7a22f84c05662a3d05d97ceff8b8d64a981f8e657080eba4d99b6c6baa989",
+        "41c6c39336b480ff2d529819a943c4c30a3d3cafc48051c33ef3c45f3ac6b4de",
+        "88515dc8979d9f3210d68a4db49ee474166b76886f3c2f778cdbfebbed70cbc4",
+        "c89f82a0a0a1a2e87d1ae7f6258203b65a0e389f3851d5bd2bc4db1625bedc6c"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1956,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe orange item shape rectangular size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "c12882062d45f9591efdb5b6b15be8929ae8f4cdcedf5e08c881dcbb69bb3d5c",
+        "f8aa41545fdd0c24c1aebe18d9a565ebeca2dd8a7f4b38cd04e8dbe86eba64ce",
+        "ce35b5b6b3ffb98089f53f4e1d4af467480e40466c84b05ca2c08b808b5f3aba"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4429,
+      "score": 0.3333333333333333,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction open toe women s flats rubber sole daily wear color silver size 8]",
+        "click[b09qxf3v3x]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "627a7e8a82b03762c84007f79140d0df5a0222fe7ba5ce95c6f6e0d2cc7b7446",
+        "132837930ef061e133b2f44cf7e923f68c895fd7a675133f9ff9dccab6de3537",
+        "4bbcd629c5da08fc1a53a34b363470b1dca80938360fcde930c1ec835de77475"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 829,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction quick release hands free iphone accessories wireless charging color original style vent]",
+        "click[b08qrhvs6n]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ea3a6a56ae62e0119cc7cb494df7ecf1987be24874767cbc7fd8753d527c67f8",
+        "5cbbf6c8ef4a585126f5123c0621b1c25126a1a3b45228d3d88c24f900f0c7c5",
+        "ad0e3ca7cd3e2288c567f336c1cbdfe32b24c67d3af2a1f62c3cc4d3462824fa"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2913,
+      "score": 0.03333333333333333,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold hand wash machine wash men s t shirts tanks color gold 1 size x large]",
+        "click[b09nd9dp7j]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09rvf4jp1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "aae0567131928a83bc40ffbc21fb77f7b7ce59e8b1089f11ee07e6ddd1b4489c",
+        "4ca4bc98d5b31720774c76b1b6518196cace61660025666cdecd1f9a2014174b",
+        "bcfc4ed6a47352443e708d6346bc71cef0a74a9e2aeab68097c9e6ff814a7110",
+        "4ca4bc98d5b31720774c76b1b6518196cace61660025666cdecd1f9a2014174b",
+        "a2364cf37e693c1bb910ebb29a0eaae586c9fc56c33f84f95eb8e0ee710b63c7",
+        "c3b962b046ef83db96504fec733cdb24ee01b8395d2fd457be07de5e99418ef5",
+        "fe46b54ca4024af1170b19bfbb68d52a09dcb1cbb285b96a63e6b847edd5197f"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6636,
+      "score": 0.05,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction long lasting high quality hair loss products color 3t51]",
+        "click[b09shrv5jw]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "67bf8ef9964949eaefa4b02bb9896c645f2e5446b4aa0f5c8d07dc20ed6f0188",
+        "3bf8567a656cf2e0ed0a4352f685a9006a453c50c1f180a703fe71c2aae39050",
+        "0afe3475f4a36bf5f6a67a1b460b7977b5199fceb698e405524f38e7f4092f2e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4178,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown beige item shape rectangular size 7 ft]",
+        "click[b07fkgqkz1]",
+        "click[7 ft 9 in x 10 ft 8 in]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "21675d5b52e995414e4ceb956463af528214db571b2a6798433222412a1ca418",
+        "285283114db2f6d98d9d632cd3e65c0218600232c3b6532a5136041df6e4b845",
+        "9e9f0161eb055053a9570b6e7b0678d232ee9aeca82ca8d47a9d85af55bf33b9",
+        "9e9f0161eb055053a9570b6e7b0678d232ee9aeca82ca8d47a9d85af55bf33b9"
+      ],
+      "trimmed": 0,
+      "capped": 2
+    },
+    {
+      "id": 1223,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 1 light grey size 32]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f1fcbd35a18ec8d26240d9186ef75de6a23fb6c1f640e76c2e342d1a0d267afb",
+        "bc0e2e6d783d4a82d98273104b23f726d374b9cc0bb2e9ac5b2919558ab14a76",
+        "c672bfa4d2f1b558b1ad7beb4d50ed78632ad8c91c38ce234caf65b9875d8c82"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3025,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color navy multi item shape rectangular size 7 ft]",
+        "click[b07fkgqkz1]",
+        "click[7 ft 9 in x 10 ft 8 in]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "7b4c28add99aabeab0018a26c675b7d0d2b03a2364507021e63de6f6c5d2470a",
+        "bab49505bc6fc96f37b97247dbf2d2e4183dea94ae8987e052983839715c7676",
+        "42cae2006c78c90973f101bb7286b5c31fe6b9676f7d5b0d0525d9b2141eba4a",
+        "42cae2006c78c90973f101bb7286b5c31fe6b9676f7d5b0d0525d9b2141eba4a"
+      ],
+      "trimmed": 0,
+      "capped": 2
+    },
+    {
+      "id": 1951,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color red size x]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "a482a4d0908193708a455de9470102f66c9f15d31463ff566c633d762c8fe586",
+        "6d57410fceff1f26049ba22f4e4af911e1c03a94162ce0615e41badebd0cd02b",
+        "2288162dce5fe328e48cc5d9b72d95fb9a8158fcda25e13cecc3c615c7cde270"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4342,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown beige item shape runner size 9 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "b0851e542af094ce431880d7bc262fe74addab284fbbbfff6441d3e2202b6a13",
+        "185bfc2adf6204a4e421f80ecd6c4cc9a9049288c9ea0974cad3da84152f2636",
+        "a355ea0edf45cd0dca13dc974400580a996603b47d6108181b3f9d2a777743c2"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 6838,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color navy red item shape runner size 9 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "e3129c94751dd4075eba136c510676999dd8f1a0c69215dd55a943dd126e8d58",
+        "07ac477f8580a0d6f5457c11fa73ee359f7abf6480017ff77cba2ec8240ea2c5",
+        "ee3129de2ba4d67c45de7f4736944599a948e7fe2419d6999722ee1d11254963"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5453,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction teeth whitening easy use children s dental care color j]",
+        "click[b09q55jlcs]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "e7c8d4c23e4c42ca4877515bfc70cb1fa33efebe00232f76f4b2f01f6194798a",
+        "4f261fc39fcca089ff0cf569adc6fb16ef9a763eb07686ff514321d72deb02bd",
+        "87b3d41ae7ad83794718cbd812ac659348f55293e91a2e57144635b3dd4bf4cc"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5976,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction quick drying women s swimsuits cover ups nylon spandex long sleeve color yellow size tag s us]",
+        "click[b0861gwjv2]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]"
+      ],
+      "anchors": [
+        "ec92744b02eb50e0a7c408fcb799f5b903d0d1b32fa2a2c03aa9ac45dbd7124f",
+        "4b2b39b5a9d2a0e393943bcf75d53fe9aaa19ac7ac24d6e965e1b5318e7fa965",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286",
+        "826d7d74a254c1d08441af28bc4da790d1513b3dfbc559430bcf36ae89353286"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 534,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown beige item shape round size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "419c4e524ccbd6793c0d0b2efe553778b32ac485a384d681366c343e95525820",
+        "7f3c27e5e412526128ab83c8d6daf37328f53936edeec74b482aa24aaa58c39f",
+        "706090e93b4677833e6564ab9c94c5553bb804ae6f8708691ae7392975e1ea0e"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 883,
+      "score": 1.0,
+      "won": true,
+      "done": true,
+      "actions": [
+        "search[instruction easy clean easy assemble floor lamps contemporary style living room]",
+        "click[b01ft2kxjg]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "417e4307591ae4ef5656c848e6b6b2f7e18f76ca7733f79b16389a01b6e654c1",
+        "1db894386f1926ed648225d7f1d649d5525567db4d5150b8a62af1bd11ebaa7e",
+        "11668d067d2e3694303a32b1bd1707e4eccc792ec604623c405e226618195f9a"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4987,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 sky blue]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "967acece32072d52bf26b319a3accd128c015703284bf1701072d132aee997e1",
+        "35a6f2fd265fc08c1059e1342d90008ba127023fdadf4da7253574e77e391b9e",
+        "8a8ca98c59ffa523c15cc60ff8217381553d4865ec14231b95fe77759c298520",
+        "29b93b8722076c07185d44a3066d3f342bd59b3779a688f07d8eb4bb1df5de62",
+        "2b59b05afae4ab2c2ef616225dc51db326ce0eebb0302f617f92e83cee4c0bd7",
+        "baea39d0ebb7fccc1d9be5f575d959b455cab42b683c826ee02b6baa641af772",
+        "c453e2f5ea1eb80601186830934752e5cc5ac0184694f124d88b6cbe9ecdc642",
+        "5c6ddb79f5736a58a71358cc769f34e8a8eaa9bcab78b08ecaa17efb4559917b",
+        "33882c3bda7f7672551f223c4df65063e55f3a2fd8c6666d67db37358dfc28a3",
+        "327022793c60219a90a64fd503d5514cac2d370a32a05c94f93dbc1fc66c5fc1",
+        "c0fac760f7d2e2f5efdbfb9c8b289d195df134da79d6ab014576f33d476d7cdb",
+        "7fe7901ea440d45b89cc760082e82815057053063456675bb81366e3bb3536fd",
+        "a10592634285f566fda02b13bc02e4408f80a1af9410ffc833bf58a697a26626",
+        "ad2beb92076a9e3b1bdc56e0b9ba2797e43d54e08084c142f9d5d0a6f2a51ce0",
+        "845448c7a8ef55504b7a972d44609f01571a03ef0ed3f603a006772257d509a0"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2272,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction easy use high quality piercing tattoo supplies stainless steel]",
+        "click[b09mm1s15k]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "274166fa7b36ef9cc9e9aa3099aa6c8742ad16ecb5dd355468a088462f3fed76",
+        "cf0dea66caa9110cf8bd175ce152eb49356ded9eeb70ddbc9b2090138b947ee1",
+        "14de187012ee4f19f8cebaf29eb5bc3bb875d30af837a12d293294acf490ff31"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4508,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction non gmo dried fruits raisins dietary fiber size 10 pound]",
+        "click[b015pwvrpo]",
+        "click[2 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]",
+        "click[15 pound (pack of 1)]"
+      ],
+      "anchors": [
+        "2c13b129b9a825306bb3286049d4f05dc76d2594b3bc34f7623961dd12d0943e",
+        "e315664b0a94d519a47b50548eaf8f359684edb195a8221623fcbf3cee885d02",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae",
+        "781b69635df525ff85a324c30372bde5aa2713f007ab29368e70dae3488f21ae"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4118,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color gray size medium]",
+        "click[b09qqp3356]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]"
+      ],
+      "anchors": [
+        "59222b3b433d66af2990cb0e1b4f7bc5d7d441ddb21ad3918042df0084bcb8d5",
+        "c6491e2d516bacd6b18b882bd3ca3e820c6a8b84829602f87f5b70063477ecf2",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98",
+        "25c37be9692045ec6cf7a5592338270c931185dc93deaa0f8240675dfbec8b98"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5650,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 navy size 40]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "2be417959b0bdce4b2c7b4aad14bf99ae14016a29b8ca07c145aa2e89c54ee6c",
+        "9c505e5e1c87d6a7331b683a05bf9539092adb5b7e62c0909f2a16e3509632e6",
+        "e423c06f53a5b21c919d3beb6069ef3af245a74c5d4ef4ea2240dffc5ac0a2c7"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4169,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction open toe women s flats rubber sole daily wear color natural brown size 10]",
+        "click[next >]",
+        "click[b085hgd5z3]",
+        "click[01-brown]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "75b5da4076b6216f2bf3613247c5e16e47a7461fbc809a2561d113ee3a2c9867",
+        "44a1eb6aa7bfcd766d935f066e7f955f44acf07c880af9c777518d8c82515108",
+        "c62761c95335471f44e7d1f7c85927fe2b0fc24df7bfb904729760356a2d966b",
+        "5e6981286fe642044bd3354b3225c487c49b8846d33578b25538472ca9e73f0c",
+        "5e6981286fe642044bd3354b3225c487c49b8846d33578b25538472ca9e73f0c"
+      ],
+      "trimmed": 0,
+      "capped": 2
+    },
+    {
+      "id": 3572,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 blue size]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "de3cf45ae5bcc438a6c2a2a83fc2f79eea5544a78c626140211926d01147f555",
+        "8a6cf0dcf0394e477907f5b1120b3c6515b5b5ef677459f4210d9bfd4ee6bfbe",
+        "3b3f9b7b0e113e662fc6517b600143b473f6ad20ba9e5ec2c68f18076c07417e",
+        "e28071c754340601900c3d2abb8b289eb43b39efc30850b638c98eec30d550cf",
+        "e38525c6493fdd7e675770caf0269aa303d6f9ee48388fe1e55258b92f8969a0",
+        "8c7f2a1604b11ea4d6bdc97decb4c870629e697982016c76aef824024a3c8ad4",
+        "7edafaed699f17df27a394fc49c91839406e3e41d8c04246afcb65fd880a4a0d",
+        "b85ad58ed2da6f7181cc7e986d37495aaeaa53905f6c8b10f51ec95841f73608",
+        "a195d43ce1c3e8e3099959e4b4c04dc1f346877b8896fa1d85811ea113108607",
+        "39a120c4725be33af08e7442e0e1a35f42f5b88dce14dd497270318f83b08b3b",
+        "05dc0872cb580e6e4cd28072974cf0db4068ee5055971669328e701478ab279d",
+        "873fcf7461a1037e247c96cd0b6179379a817b6f0c98f482e9218d7a1aac31d8",
+        "6b761ce1f3390041a3483a451e92e90f18ae735ccaeb02fb975bfceecb94d829",
+        "9963aa37397230418f973fedb3587c508d18ff448dd3be7ec82793b42f82a65c",
+        "34562e25022e09bd85c883721ca475a742e8052bb39779c2525789160e0b764e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3436,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown beige item shape runner size 3 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "31d0e3e01c39a62abdab795b79ef0236ad6182cca4b67a7e1e3b501a5fe2c30c",
+        "675828144ad3dcd9052e294bcf55fddc522511d8c6d7fde75d5c714dce2a419a",
+        "a537c33b42955fb26ade846bfa4008f11ed3c7f0c16615e8ac15d42d733ecdc5"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2540,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction officially licensed machine wash men s t shirts tanks polyester heathers heathers cotton cotton heather needle sleeve]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "2d22772735ffc4d44aa611f73ec6c9a8256747d5d5e8c240a018020f2a0bd216",
+        "a2183502e8402a88c5d81625ec271fc2d8dc0d510fb30247d3e4e489f14eb591",
+        "43d620c914e1332c380c4f3bae9f1c2198a1b476630ef2319c718392190c7e79"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 473,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction high speed easy use printers scanners]",
+        "click[b00a0wg5kw]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "cbdcc05f78ffa7ed6874f3176300df80f0ce48a932ab719e6e9e56121aef6467",
+        "8936d5d39f0461c99c3ae8fe7992301735026144df329c0c348ffc528defe275",
+        "249cef7489fc984d4a929258fcaf8ada16d4b808d12cd84ecb2dff6d0afadc46"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6275,
+      "score": 0.5714285714285714,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 black size]",
+        "click[b09qgk5xhz]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ce7dc621805a90e14a4dcaba364914fa9cdc0ddf90b65ec8a5c8fffebd20d1dc",
+        "2d1870dadce62f2b4f865d6bafdedc372f208fe2aba87d34936a377f86a1b943",
+        "66cbe14d306be88394c90d45fae2aa55e12a0e7d8b9f549f18f2e4bb033e7a35"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6560,
+      "score": 0.8333333333333334,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction quick drying women s swimsuits cover ups nylon spandex long sleeve color grey size tag l us]",
+        "click[b0861gwjv2]",
+        "click[grey]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "34b55d315c864480a49fc3cfab8e9d164c854ff3f5b68f915ee5e2b8d8841f82",
+        "d18e7d60d73800ddc86e7cb2f29ead5a20bd1ce90e171d9c27b33b19ad22ce6a",
+        "3891275d894e6c8587fd928ef8779e2f3d1c3c784f4ccad6a1f87225ce8bcd03",
+        "3891275d894e6c8587fd928ef8779e2f3d1c3c784f4ccad6a1f87225ce8bcd03"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1062,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction machine wash men s tuxedo shirts cotton heather needle sleeve classic fit color red white fit type]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "5312a6e620571ce9ee1b0a9aa5f01df97dd8d51daa305557ba6db83f6466cedd",
+        "724ec7b035f993268c47a050ad651c7c52401f66b12b6954ba778a0d42847ccd",
+        "03f81be6e19b870bd9572df95be7dab2fcfee8dedd88896bc08b7384d0fe540c"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6616,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color blue item shape round size 1 ft 9]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "856b960698ec476379429129cc186636cb7af2ffe5f99a219a05e2f7c78fb3db",
+        "a74a8d2c01a560745679361a1c83ac57a044f859ed1225bd63f3b47fcc9d1183",
+        "b8dc52441d011b0f668fc89fc2c4de1b9aff8fb329b95312ec44f552fb782b1c"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5307,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 royal blue size 36]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "2abb9af466be3c918749abe232feb30a2b898111b2faa291dc113a424600e08e",
+        "c44643785be370081786bf3695c8859b750329d34ead55de0fe018a587382374",
+        "caf3e8bebb328f10bb1e3d33c147ed15b481754b1e05a9813baea9df57db7513"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1608,
+      "score": 0.5714285714285714,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 red size]",
+        "click[b09qgk5xhz]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f0fa11f46c8a7e02ad1a353f65194f6d300bf893e2beaeccab9f50146c058fb8",
+        "fb73f95cbd1f5b3bcdffe0fe3265369f227aed2d862e45926251d4af0a9630d6",
+        "b02005d4df2e33526bb2d1d19587c03a8e6ba82c075f20b495510f7b131ea32b"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2626,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction machine wash men s tuxedo shirts cotton heather needle sleeve classic fit color black white fit type]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "5c2ae716ac7f2bd5aec5c507029e02af5b5f0a461ab4683d30acdeb7068463cf",
+        "ad458ab9adb4c340080c34b8472335554cb039f7c5bf2e525023911ee10abfa0",
+        "1babe145f810c8214763e13ee04335399b353b2b304bd4f0329858c9c13c07e9"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6451,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe item shape round size 7 ft 8]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "9442e163689b30e51531b76de3ac91b11d65f59a2909522aa34b53f6b138d641",
+        "8321808f38dfad598ad962176971ef21318024c918fc1d9ca19080f1a05c499c",
+        "e3ba2dee5e02b22749cab008038fa26259eab153dbe3101ccd07cf4dbeba9b95"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 1496,
+      "score": 0.1875,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color red size]",
+        "click[b09m63b87v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "5b574fa1c68dc911bef022fdb10b5567346242db8632af0cd4da7726edbf6fbe",
+        "9c776b5777cd4e70e00dec95a8402835bcee7d6f4240e321121b11aaf14bc910",
+        "88862e481ebc1481734451e5c475f6317f61c9993f863070c3a8824ab6107937"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4341,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 dark grey size 38]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f0c749846a10ac950383d926601e8ecc9aaa954d97872d426e68b0bf573ffa61",
+        "86f1059c672eeee0369450de7bfff18a00c6383cd250c8f6b68c20fd86f3bea4",
+        "b98570f1128170caff607bf876bda00aea1744088684078aff8a2770bc3dc045"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6775,
+      "score": 0.02857142857142857,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color khaki size x large]",
+        "click[b09nd8p2qr]",
+        "click[< prev]",
+        "click[next >]",
+        "click[b09glvmlms]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "269bc50cb3b5168c526fe13faf8b9d53f87e45bd1f09296c903b8d933d3928cd",
+        "112f647d71b8fa068acbed381613bb4f665b768e427c8f847f0b5fc9cbb2e748",
+        "02f3caeab66db0caed074f0bbb1e99c7c9f9cfe395ef19c70a96477ce69d94dd",
+        "112f647d71b8fa068acbed381613bb4f665b768e427c8f847f0b5fc9cbb2e748",
+        "9ff22090ff8995c4d0d61f1dc80efedece6feec09c1054a82c3183fa8aeb803b",
+        "7fc538c06b909947691b7b67a1072a37db4df387c20788e87e5c12ac722187fd"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 555,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction officially licensed]",
+        "click[b07xpr3r7n]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]",
+        "click[xx-large]"
+      ],
+      "anchors": [
+        "f49a6a1cef363cceb7221746980113b98a4045ab37e57e29805d9456368aafbc",
+        "d0ff34909b9a76a3b0e02fa90cc9d1751b7c3bcf154f71efb89bb7254f6f1bb2",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011",
+        "07229e840332a717b1fd27a1029f7c005408fd42d14c6fe2fbf3cc04d2c19011"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3050,
+      "score": 0.1875,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color orange size]",
+        "click[b09m63b87v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "bcb0ed7865e5a1930335d7fdff80212a62051f1a6608c900044fdfade426bf7c",
+        "607004e0f86803dfce2f67d1c6985febb451d478ff1e1962b3168a97381cd3c4",
+        "697a316a68f23e7ffeb3bb59d019c94254bba2a2321deb82f4b2e0e6e02117ae"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 753,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 pink size]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "62d66446ea9bd58d27e9a29185c2316f8814b580e3d34d05df8b8f8527c927e2",
+        "2b786c8c8deb3538346d1045183efb2744243c015112675e58f5c891dd82945e",
+        "8e5c350f5442f5d953e0f4947672a247ffbe6ea71bb48d095c9d28c946f2e865",
+        "fa1221a9ff810234958fe53da5d99074aa4e8b1a5f86c30a269cea7deee266a3",
+        "18c4439fa9206342e8b8a4be7ee6ebaa8c784dc0ad6fb2618e73da573fa9dea3",
+        "0ef655014c4d0b7c8b7983175311f094feb76bd881b1c96f2fa64d14c098a673",
+        "0b72b37851cd71cf6cd01c65650d372a48440d820c592f7b928b55f2bfaefac3",
+        "4d34ba2ca57e7256423f33d63b8ca08fb9eab482908b3435838259ac9b8af3af",
+        "93a79829852443e796b125661f0f656377671acb2b9571b8528b6b0eb76b123c",
+        "88dbeac9783b259740e19bc490f1765244f883d6a1d0f65784141f79a0dad2e4",
+        "1b210f03ba1af988b305116254711df18516d97f8215b3bb03c11041c4a37f81",
+        "d95f96d4f2fe148210130ef6d78349f0c6ccdd6eeeeb65a56d1256bf74329481",
+        "26658b5b3b955b742e7ed01aadb6c5025a2a64ef8acbd053bd46653bfa1520d5",
+        "3d36e226f2d352a1f5a30d1ea925bc99a02413898cdb5c27b670444e324ab0f3",
+        "51f1bc501135c752660d3b4f4a88b7aecbbec99d5b068399389191009a269133"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5526,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction women s jumpsuits rompers overalls button closure quality polyester polyester spandex long sleeve daily wear color wine]",
+        "click[b09nds8f4v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "9c4d965935e9fbf51f9edb1318d7ed80470db0a8a810caa75e8273b7650457d9",
+        "dad18cded59cc2c65d7fcd3714d63be67d7309248da15ec0a3dfce9dc9094601",
+        "d39dccd0f1c02242077bf9ee42b951000505d060dfbe5b52ac4600dbb33192f2"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 306,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 1 light grey size 34]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "6eccfd3adc6336e5844fdb6e0979bdf4874e8111a7f3119630d497f87d1ffde6",
+        "54b54cd388645cfe2ce60e9018ffb5b43ad4cda4ddf06d9561ea3df05a7b4070",
+        "36a6431ecca268e2a80af0a4b342a78afdf4f92eb05fc790d203a94abadc18da"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4001,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction height adjustable dining tables glass shade contemporary design clear glass dining room color oil rubbed bronze]",
+        "click[b07zbcf88x]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]",
+        "click[oil-rubbed bronze]"
+      ],
+      "anchors": [
+        "9dd83869028eed8ce92ceb72a1bf640aa9d532b826ebb6db8c0838fae9353ea6",
+        "f309002776fb7be4ac4585fa1dade311c62efbc1587d3c24cc48726b0744ab14",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf",
+        "42315eb85cc303dbba74e2d1a494a608af3b96640c8fe17911ffc6e6ae6a40cf"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4569,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z royal]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "99700dc69e20b7e7231a83d7838346b8226ae37aa83e455c1d76cce9dd350a92",
+        "c8156145c01c3b5bbd769349d4dd1a3bc8757d50b8c8b7c1df5f74410a0e5d05",
+        "9e922750854f90cfdf50caebd87832175c65c5fea8d84e187843b4016b920975"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 3638,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color black size medium]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "44c5783501a25b9b185443688910b4c995c56df1eb1c0b8f9c1535d790beac24",
+        "e887fba551feefbcb4941608d9a205d5ea76298238ee77023dee1ec96bd4583d",
+        "04aa4ed1bce2cc05ff083a86794eee90d1d5c8a9e191d50335bcbc0028804658",
+        "8c208b34d63e6854885c343deeec7c7cc5a3bc10484530ed8b36f8a763bc36f0",
+        "167da591558af443f2807ec710ef677a223e647145719ebf93acd0128fb1076a",
+        "206ba6f846e07608cdcca16b3904c484a11f8855437be423533a82a2f7c7e0d4",
+        "88ddb37aa706ba5fac9664667cbdf5ca101254548c78215c76fe78a4daa5ffad",
+        "d0778d92def8d0e2cd67c5d86c8f0989c120736b25e037ff27d76e558aa7d33c",
+        "5c4b6325dc045dbda1b5d787c44dd7eb03ae8c571cd7a15434abfa59b6191ef2",
+        "c8554adb26f84e8eabe5fe2483fab6b8d3359514eda4d56cd4a39194c02af064",
+        "b9919f48d7be02e75bba8d8803b94614cea26e4aa4b40f2dc3cdb02402b07d6e",
+        "8cbd0153dbc8c1d7d1c36c75ea9942ffb16d878f330409192180ff2f1565f07f",
+        "ba5da66def6cc7949ba5a6bff4cc3b8b1c35673e2062d49b084a8d5f224af54b",
+        "ba291c4563186605327e7bdeb1e0a8e81a6c47e269ec1d03f3816e24ec2124e7",
+        "1560971b03edb4e9901ee25d6684d4ab3d9afec5d4119c465642a7dd293ce35c"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4692,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction butt lifting light weight women s shorts high waist tummy control color blue size xx large]",
+        "click[b09qcp4579]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]",
+        "click[blue]"
+      ],
+      "anchors": [
+        "9ad12963c920b3ab36fe78cbeb1ed284291deed75f9b8e61c62fd3f6f9d77753",
+        "267d33193279a4d1082f430334188e940f0cdfff049ae43f1a30df3b6285e740",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc",
+        "7c63a83fecf0a76ce12e3140f2e90c79f745fed9b0a18864e51c93772dac9acc"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 696,
+      "score": 0.07142857142857142,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction height adjustable high density easy install easy assemble home office chairs living room color type 7 fushia]",
+        "click[b09p8d2q1q]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "b19aeff8eb82c68718483adc9b0de4b9c915afc7fa2270e0821116de282a264c",
+        "08992cd47d5ceaed5794a75ef91f4c40f1b72210898dcdbf3b677b20feb87708",
+        "989c08e6e7024609ba4d7f8600427ef87ec7b1985297afaaa2ee8e6246691cee"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1556,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction machine wash men s tuxedo shirts cotton heather needle sleeve classic fit color dark heather white fit]",
+        "click[b07t3vmgdg]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]",
+        "click[< prev]",
+        "click[description]"
+      ],
+      "anchors": [
+        "94f588ab78e73e7320dde059f49cb2ce4ce93c2015307fa4e7cb100b5003eef5",
+        "2b75b197fc772371ea18abb45dc847e76542ca4636d90287d3b30edcadfe543d",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a",
+        "d6d86d8fc1d9a8932604c7cb47d17a8a1b2fe4e0a261511bb74651b4db08c8a8",
+        "087c83aebdd30df0c8d198136454ef9c318fbb22d7d0dc4b8587084e1a96702a"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 986,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe orange item shape round size 7 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d2064551d8033622e554a570b39578978b666a07f2011753fc36d0363b3b3455",
+        "d6ce527084e0bb49c64dabc72b206aeaa4bf445b0c3f6aaf5f96c87c9218b419",
+        "d5470b9ee3366d682080348a0da3962035e64e00544cfe6a001c4740db0d7d1f"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4223,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z dark]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "1d3901606cea340d880e957796ae94dc0593b58da12b2c484b0b527e8223a5ef",
+        "34592afb9f794b4f1aaeab134c1de448be53f118bd2a5927c8c3b57fe6a7a007",
+        "dd38cba377ff2a6b316e9c5bda69bcf58c4e7fca2c66ae2ac8461c63a00175b6"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4389,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit straight leg men s pants elastic waist long sleeve relaxed fit everyday wear color yellow]",
+        "click[b09qcvcyvy]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "b305ae9ce4dd263c943a0c124b52e4318d4e669ed04b692dbe0a0e1e3f2e7bc8",
+        "6e107e36ef2bf039ff15f1a34c04ee459f58d1df2bfac87ecdf6e227f8d18260",
+        "f3ec98cf2981194699204c72c1b82881bc8ad35838b0686f470535de2d008d88",
+        "6e107e36ef2bf039ff15f1a34c04ee459f58d1df2bfac87ecdf6e227f8d18260",
+        "8cef5e0d6bd0982b8ce4213acece7c19cab32ce1c3a4a1f0ebf1f433181fdaa2",
+        "2da74a5c6d818bb51098655bc16d840e3c3cdf1d1d2191914243a3b4d8a01d24",
+        "4752074daf57c29bac77aff4ec035212ee00cdd507784d2839b993732f0075a1",
+        "59383f1b84a75d6cc6ec38fef1bc6b6927032982e752d07155e08fddb75e2e05",
+        "26fd5c1d129c8ba802ee3b5190fd860ac3c4b9415a2212489aaf310bfd43e403",
+        "9b0ef5bfae77a1536c00d17a330ffaecb1037776cecbcecf0047cca11cc7cc49",
+        "0d4ca8ea1f356f9e217e636f94c50763fba20f3d77dc2886be51aea2de0c1615",
+        "9c79e2c69da87ad9770c58ae58d160a7c03df631187a3346df7112fe90eb663e",
+        "0247c838287c9f278a6332b2e7ecd61df1c23a8e526548e536ab015b4403abad",
+        "8df6d3a2f33b368da00a7aa170badd6d07ba9bed788938cbb2f653b32124793d",
+        "4707e0de9cb635751168c8d80970a5f2dcda000cc50f6d988c56d56bc86cd5ac"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3473,
+      "score": 0.03333333333333333,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip hand wash women s loafers slip ons arch support color beige size 9]",
+        "click[b094rbns2k]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "85c5fd75eb34b93cdd1e89c99de1acc6675a463d1bc9596194794e7f9de618ce",
+        "15bb713fea6cb5a3bc8ee59a1b505ebcf9363864ccf0e2a5ba0742f4e28b4677",
+        "407c03ee9f38d35d0224e18585adbfa4b6b45704e6844459ac09274b01ee9893"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3653,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color blue gray item shape rectangular size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "b23242ed86b979f10f743dc5fd9b6674e3a8d789cc9a693929e319da54b5e70a",
+        "f293ab312c22fdb72833e6eec6cc9de5115912e85c89b70813aea916ad609c23",
+        "fcf7b9ca41cc809fbd73374fbe696cced0509401c38133b5cf9ff1f9449a6c4a"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 362,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z nude]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "7b6bd0cbc2c05fefa439afde3a0e8c0126fd647dcbcba8402ad04d90d056d4a2",
+        "748ff84a2644e9416eccb23979217c2de15f5cd8725cf87cda4cead0c4e1b43b",
+        "50d48cabb7fb85df10c4affe55ff87d141cb0bcc4102af21be8149e785897986"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 6659,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction officially licensed]",
+        "click[b07xpr3r7n]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09py89b1s]",
+        "click[< prev]",
+        "click[b09py89b1s]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "901cfea624bfb7ad588917b0c00099e88d2514489883b6fc06351bea9a234a8b",
+        "8e2abb7a1dcabf52aa241ca03e29d89d4907cd1c77fd9386681ecc78b7e71b2a",
+        "b47eee338f214830a8170af41fd3cd8c2d2a4fa8497f1eadae259f4e40bbcb93",
+        "8e2abb7a1dcabf52aa241ca03e29d89d4907cd1c77fd9386681ecc78b7e71b2a",
+        "6fb4ce9dc9edb5c868baba1e4415efc14f454351f9113f9657f2e4aa354600f5",
+        "6b142a48009dc769fe45679b3fe4775b2678828f8cc8437e93ae42b43fb22124",
+        "8319d561674d139308b4e5a39d04c8c78c0de4f311d21a37f8d5276d5dea49fd",
+        "6b142a48009dc769fe45679b3fe4775b2678828f8cc8437e93ae42b43fb22124",
+        "8319d561674d139308b4e5a39d04c8c78c0de4f311d21a37f8d5276d5dea49fd"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1510,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e orange size]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "feeea61e85cc151be35bdff1254691e84a7f54b9401f85bfbb5cb559e8f1baca",
+        "03a8648034b55674853e057e6ed876a2ceba039ef9e392a8a0b0c4b1461a41d5",
+        "4ab1006496adf60090668c574462b129c89d59d58c4123ccd53b56cca65eb7a0"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 13,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z khaki]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "0abcbb32744efe9881f03c1338b8cd025d24fd4687233724a248ffe653fef245",
+        "359bb974dcb2f4fa82e5178c2505137a5f70646b7e399d8982391e7d24059236",
+        "f0b65e92c6fee94a53454e58a22943cb981a00c00c472f292c0ae0653122580f"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2770,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color blue item shape runner size 21 in x]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "a8cbcaf1daf873d269ee5ff5b28a7f6780fd7ef3c82102e5754e0884d0bd4fda",
+        "815854d1a55c27930c6fa8fe9d61586ad919e5b8029848415b49700af1a4d169",
+        "38c07f71c0455d1d608c0dcc960043c728475ae4d1bcca73199a0ab738812e2f"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5247,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color black size x large]",
+        "click[b09nd8p2qr]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09hgfv91w]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]",
+        "click[157- black]"
+      ],
+      "anchors": [
+        "82a40ca2a409ef6ce573982d38976eee0c47b30d1016c658298a6f18965d573c",
+        "d0af3759ce8a207bbfdf36bccac516b6174ef9837f677363172adca8a61196cb",
+        "90a2831f5d825f35a7c9c3b8cebce4eb8eaa469af16b4831b8e1e4b354e5c388",
+        "d0af3759ce8a207bbfdf36bccac516b6174ef9837f677363172adca8a61196cb",
+        "5fe4822251d43e06fd346ac8e31aa41c54b3f42207053e6fab6fd1f005fab9fd",
+        "bc837fe4f004e58f654b8e019fb5db12d7648684f3523dcd1405687445191f7b",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66",
+        "e985749f1a93fefe4aeb2d3d10ea1e5c7648db2c00dbb0f65dc7ef6f3c457a66"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6867,
+      "score": 1.0,
+      "won": true,
+      "done": true,
+      "actions": [
+        "search[instruction wall mounted tv stands high gloss storage space living room color black tv stand 70 inch tv]",
+        "click[b09s6s7lg1]",
+        "click[black tv stand for 70 inch tv]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "c8623d6689f78c40f3fd196ce0637c101d09c88caca58be3feb66063b7d3ca00",
+        "ccf9026e9a2be6b8317204afdfff8a79a0e90ebd9baae1d5f678716ec0f57801",
+        "a80d7b9d78c30df57727bcfb69fb1398fa23a5af0012dee127f5db5ad5625060",
+        "a80d7b9d78c30df57727bcfb69fb1398fa23a5af0012dee127f5db5ad5625060"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5727,
+      "score": 0.1875,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color orange size]",
+        "click[b09m63b87v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d25a82866ef01d2c904b84b96e46537b688497d7cc1052f843a10190017b376e",
+        "098368ec3fe6d00ab1f6391113391b0a7eb870037adfcfb0a0e1a31ed807e244",
+        "0bf652fc63c0925c6fec25cb6be74b00100ba2a13af0b392efc0accbbfe8bf2e"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 1661,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction women s jumpsuits rompers overalls button closure quality polyester polyester spandex long sleeve daily wear color hot]",
+        "click[b09nds8f4v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d3257f420b05463b711972d0331d2f4fef3301579c141bda3419baab971fde69",
+        "cf05a1d2d98af8367b15f1fdb7673df89c21f26421659e4f17713cdf1daabcf8",
+        "22f5a0971ffc7a10dd659164a106c1d7f2beabd12bbd79efa71c5b49ebc57a4e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1605,
+      "score": 1.0,
+      "won": true,
+      "done": true,
+      "actions": [
+        "search[instruction non slip easy install ottomans faux leather size 60x40x40cm]",
+        "click[b09ntccvgx]",
+        "click[60x40x40cm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "b9ac68d916e95767766ecd30a2f2a95c6f41b1053809c2323fd286abfe9d1932",
+        "e4c322134edb6e8e1c689d0d9c054f816d934f052d96c815f8eb47965b5c68a9",
+        "b139728ae3e8706ba08bec1bf7184d3e34b99f285fd4908a59086a7c97d5b707",
+        "b139728ae3e8706ba08bec1bf7184d3e34b99f285fd4908a59086a7c97d5b707"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3280,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction slim fit straight leg men s pants elastic waist long sleeve relaxed fit everyday wear color black]",
+        "click[b09qcvcyvy]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[b0861gwjv2]",
+        "click[grey]",
+        "click[purple]",
+        "click[grey]",
+        "click[purple]",
+        "click[grey]",
+        "click[purple]",
+        "click[grey]",
+        "click[purple]"
+      ],
+      "anchors": [
+        "2a6e90dcf7d6953cf3ada665236df06c51e9aae56a24c468c00683cb4cf57c93",
+        "68ad3ba7bf11a4ac0752919ad4ef8a13d7293b9ffd83ae4164965117089e6c23",
+        "bc1a5d3d3c2f462b496d8daa4db1fe46a4bd755b79f7dd6d428d25982fcec79f",
+        "68ad3ba7bf11a4ac0752919ad4ef8a13d7293b9ffd83ae4164965117089e6c23",
+        "db993fb9aaf7cc54535177d464baf454129feaf693a66416cad2a66622fac006",
+        "5ad85a984a6cf0cf263fb4538d4394515a134e87c3963cd5153b7115072e4423",
+        "a5c0276c485ea654e32416b0d899a6fbf325efe3153895a3157ed6b4b416e5ea",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c",
+        "803991f17d83392e9a228f0a3fd4d1e43245051efea2f9b66e0911bfa7bf0a6c"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3722,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e orange size]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "793f8c5af68537cb5091b9145f0f73bbef9e50e00d003ea4582fa3049a303785",
+        "56d4b62ae46dd677c558410700f4286e6f8de22d28f42ccabb3ba9f3dff14d71",
+        "39aa1be5e7820406c3c527369a6db5116a8a8d5e4714868b19dd4fd124ed3b91"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4515,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 light grey size 40]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ff05dd0d83b0cc95e8982d5675c3a72135a6627d167e3da7a85621793d99d287",
+        "41818024a948a63f1826881ac72a1199788d17c91b55f6ae76ff4482abbdd89d",
+        "22e05abf0c57f98de9abf961623f19eb0d16b70234b131c5d8575a634d024eab"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5602,
+      "score": 0.8,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip easy install ottomans faux leather size 40x40x40cm]",
+        "click[b09ntccvgx]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "68077084077c8520307e3d8c0744b364f41a33b7b35ab2f52f41b06e2d0e8f55",
+        "5c1bfcf6ea59d7b63eded544bd677f17f9032127b1a3724f1342cf3a59db0b20",
+        "918bb80799a29a3d53544cafa5b2f4b8a279d8d65d5d64e47bc06afcf68399a9"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3312,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip hand wash women s loafers slip ons arch support color beige size 7 5]",
+        "click[b094rbns2k]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[b008qyogz2]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "a4befd18dce68ea309b5071351f6e81c9b9b1cb1ee1c0589e385a9b9d3fa1f8e",
+        "a92f2419fd162ac6c735d471f6564c7e088372eeff719cc3ac07d8e9e8977f41",
+        "fbae64506cb314caf8c8dbd2d85e1eba10bd1029c4fca809496d2d210b5e9d47",
+        "a92f2419fd162ac6c735d471f6564c7e088372eeff719cc3ac07d8e9e8977f41",
+        "7f05e22921d33a70d6cb3cb732f5a6e1a344911652974322152e145c154921a2",
+        "73f35ee98568c7eb66ab2ce81b5b427e73993cd4cf08e10c5bf4119b1c35fafd",
+        "6e6507f9a832114e4b347bc26b97b3178e5a67f5adf6fb51fc3eebfe59413622",
+        "0f7369dad99889479fc6d0fd45f6c6be1c86f09fb46a944d718345aacbbce3e4",
+        "ba37fd9d8291decdc001f46880f22dc6236344877f3f704413a453d3da36d59d"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3237,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe item shape round size 5 ft 2]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "0b024a424e08de3091a2384c8bc016ca0b80c25404672a93718711d83631bfe7",
+        "e317d1cb5a723c4fe21de59c3563d8ac85761e3261883b0de436d14bc627d9dc",
+        "c14fce73c6613fb08a51b42c92a0d6b2c0d22443b488e695328b0c3d2419fced"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5826,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe orange item shape round size 9 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "36911159fc3a950eda2acd760006bba25dd2799afc91c5c5b362933ff299869e",
+        "4db0193cd42d6dbf780cddd8c4e8d5381620426ce1447b403b50c5ca9256bf23",
+        "465437355e624c747bfe129eecb21427c7b91edcb95ad6c52a921cfe171c18d7"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4234,
+      "score": 0.8,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip easy install ottomans faux leather size 90x40x40cm]",
+        "click[b09ntccvgx]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d1bdd8243f90534ed3caa51053e4b47373096c1b697c538fd49a7b4f2a6fdf72",
+        "e1040b5c9c150874aa52b29f935133f6d3f2e62ca5ccff1d623540a9f5b9e029",
+        "f5003df2d1f46d3e82631cbc052162965e1bdecba5d8d5c56d31c79697a4b57e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5955,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z dark]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "3791c13103e22ace565f21508773b07225ee377839ffb12403354ff61162ec89",
+        "72cc4ec6153e003a6104f962d3b1bf2c6813cf4869502ff076cc361eb76258ac",
+        "5f0784bed05bce33bd3631bb1f0b03a2db5126fc784c5a96b46a7e258b1c8c41"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4403,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown black item shape rectangular size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "6c2287e08224d358ae023b43c2dbc5e91f850c8bcbc01a50d37561cbcfc5744a",
+        "3059d0e8c284488d5e80cdc0b3b100b4d9a4297fecce4f71a070ebaa3ecd3b23",
+        "29391f91dfa71815cae45d2c9d89d63cf46dbc7a8cde4db1edc1c392d9628404"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 457,
+      "score": 0.7142857142857143,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction butt lifting light weight women s shorts high waist tummy control color black size xx large]",
+        "click[b09qcp4579]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ef51595aef1e10766d19ce11f6041b67f9df99b1f550ce2a95b71af22284e5b7",
+        "52d5a326e8e0a94ecd298a3c41844d6ebcc58903b3d4c68eddb20bdb3c9c24ab",
+        "2a2735ea9c28b1ed229b43859dedaa7b5689604ffe842f097e7dfd65aa1ed7b9"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2862,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction quick release hands free iphone accessories wireless charging color freemount style windshield]",
+        "click[b08qrhvs6n]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "fe21bf740f93e9c37813336f55204cd3a5870119dae4d5a16651e5f6f6a15f8c",
+        "0f998495f422301520c271faa48b802ac68c147d943b3c6d5452977db265052a",
+        "2e5051e9964d36a887c7655e50a2cf1c92949e38c478645fd8da9bbb7c100bbb"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6335,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e orange size]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "9e0bbc153b628846e64ab626691a282d49ffab9a7fd8c05f0de90613a339d84d",
+        "4ea942859f2fd8a274aa9a7675a7256311846b3ff5798b1c6ea26b9776cf5c74",
+        "0248a833a4cd9daafa0c8e4449254ac43765963ab6d817615d9c7ea66cf6a6a5"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1252,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color black gray item shape round size 7 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "9707bd6df070f2d544343f7c2042151140d78303fa99111336c4f2a7f749cafe",
+        "739ac056ecfc3898ebed3316fd07c7388e20f1cfde52aa3a0b5f509289eff9e9",
+        "d9fb4bb2aaa795b1bfbfeec7c1d73ae4112d7a4c0653b56ecfdce0db59239a4d"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2656,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction quick release hands free iphone accessories wireless charging color freemount style vent]",
+        "click[b08qrhvs6n]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "c010668f480c7c78fdf532b529431d3ec767d2b0a80a15e3b1f4024eb43c679a",
+        "5d06513f442d0b5201cb67974d9154272523aef3ca6717e2c03e205db433e117",
+        "5883356c0d5e5f572ee5d0d291129b35db14aa5d73e2cb50e70d5fa18209277e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4140,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 light grey size 34]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "6bee86167ecee7d7ee9bd5cbad5af2c4ebe1bba79bbae69089b3cb11f1fa13a8",
+        "45c35f5c79ef0ae2c0c89040799da707ef78e656c5cdb4c4f3548187d6a6abb7",
+        "ca74ecd2b8fd8a58a9e9bb9f2cc1e7757e1ec764a0052235fd70ffe7e07edbe7"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3711,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s shorts drawstring closure elastic waist gym workout color 2 khaki size 30]",
+        "click[b09q5zhrvm]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "7a38672a4d4cd2d79c1a1a51f1016ad6b1d34ecb2ddabc4f3dcbd78064394e7f",
+        "28fef8587854f36bf6ced7db0bfcb5982977aa3b5091d9ad1f3004f91b40da3e",
+        "505fef47f90ea0fac6925e37c2078e2409b915cbdbee73aaeb02bd2d0c661b42"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6631,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction space saving decorative mirrors living room color ballroom bronze]",
+        "click[b07s2z9kgp]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction space saving decorative mirrors living room color ballroom bronze]",
+        "click[b07s2z9kgp]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction space saving decorative mirrors living room color ballroom bronze]",
+        "click[b07s2z9kgp]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction space saving decorative mirrors living room color ballroom bronze]",
+        "click[b07s2z9kgp]",
+        "click[reviews]"
+      ],
+      "anchors": [
+        "d02ff7322ae1cd4fc3f4a85327db0a898a929939be135393fe24b827e8691043",
+        "cce8b825da8a7e287977eed3dda6d40c610761f314ad9c85de6834946ddb9bc4",
+        "b08c298649ea42ff7dc81f4e3d3f3d9fd5921a07593bf87b7926ea0e26100d5d",
+        "e5949a03d7064a28d9dfcca7c676b7022b9915ed84302b861320c85a618b5e36",
+        "d02ff7322ae1cd4fc3f4a85327db0a898a929939be135393fe24b827e8691043",
+        "cce8b825da8a7e287977eed3dda6d40c610761f314ad9c85de6834946ddb9bc4",
+        "b08c298649ea42ff7dc81f4e3d3f3d9fd5921a07593bf87b7926ea0e26100d5d",
+        "e5949a03d7064a28d9dfcca7c676b7022b9915ed84302b861320c85a618b5e36",
+        "d02ff7322ae1cd4fc3f4a85327db0a898a929939be135393fe24b827e8691043",
+        "cce8b825da8a7e287977eed3dda6d40c610761f314ad9c85de6834946ddb9bc4",
+        "b08c298649ea42ff7dc81f4e3d3f3d9fd5921a07593bf87b7926ea0e26100d5d",
+        "e5949a03d7064a28d9dfcca7c676b7022b9915ed84302b861320c85a618b5e36",
+        "d02ff7322ae1cd4fc3f4a85327db0a898a929939be135393fe24b827e8691043",
+        "cce8b825da8a7e287977eed3dda6d40c610761f314ad9c85de6834946ddb9bc4",
+        "b08c298649ea42ff7dc81f4e3d3f3d9fd5921a07593bf87b7926ea0e26100d5d"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5982,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color gray size x]",
+        "click[b09qqp3356]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]",
+        "click[gray]"
+      ],
+      "anchors": [
+        "72f770b56302c0261e46555c8d9205c3ee24423319190a7dd6340342494717a8",
+        "c5c33484e18b1a97daf4524f2285efaa139f6f65a3a5fcd424090490d4c20e6f",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e",
+        "bc2419834ff91e27c91e5b7e1fd3997acdfd434c462bf1649c89ce886cc3c33e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 609,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip hand wash women s loafers slip ons arch support color blue size 8 5]",
+        "click[b094rbns2k]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09rprrnvp]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "93ae63db3f4c4bee73e64e5d149fe9d10c42944b8dfcdf09aa172a4d48c1b0a0",
+        "13c09e688203eb093ffb46444b8bde7126c03e12f828b1236b442fe156ed5c13",
+        "395e40fb091465ac689da3a64447037f743b8d3f22003ca8427e4ad1324d3ae6",
+        "13c09e688203eb093ffb46444b8bde7126c03e12f828b1236b442fe156ed5c13",
+        "9d758330e2cb42c2e9cf52c2da65e505088ec8a8211d55c517bcf96f39ed8cef",
+        "208b35ac1aedb86b2a4dd1371c0b378fb05587bfc5b2329a883fead8979196a9",
+        "0ffd271670a52c66bd142b6339871584cf20e3ec9c934994a80fdfa8b2dab668"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1206,
+      "score": 0.6,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction hall trees solid wood storage space living room color brown]",
+        "click[b09b77k9yq]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f3dcaf92ddb46ae7a61747a6fc687ae81a03cbf7721e56ea08f6061b726af40f",
+        "72140a5aad69e12b8c971ece0e2087e80b24ef1aefcd148904d12f7fae905df6",
+        "685760e794dabefbd5bf35a6ce5376431c8162e732828b14a6ef9fc7314494a4"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2179,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe item shape round size 7 ft 9]",
+        "click[next >]",
+        "click[next >]",
+        "click[b01mr4q0wa]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "102c6420ed0dedfcc1b3fd31ee112fdb779e230606498b5e3ea53babe79df24c",
+        "8055649bc663f042059fd86f8f10ad1a80882b8f30ff67fa362bf808896fd883",
+        "33dda755fa04fbe1fb835a6aea57d907908f5c0d20aa180258230bb5f526c1f0",
+        "abe116f9fc9ed69030a78bf8373784c25d4f0b01436b77257a4deed52f90885b",
+        "ef6e5064f80bee3016513593d64780d229e6c2682ddca838749924d7d429b035"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2977,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction non slip hand wash women s loafers slip ons arch support color beige size 7]",
+        "click[b094rbns2k]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "7aed5f96db20bf341ffd138c4c187b9cd60b6f5fa98de4a1fd68997f70e39871",
+        "00fa660b8a2bce74a1894652714204366eee0c40b22e6750a1710f957f9e6503",
+        "f7ea770beca297e8f60258246aac000dd4346d6e75970e80e477a4aba163f82f",
+        "00fa660b8a2bce74a1894652714204366eee0c40b22e6750a1710f957f9e6503",
+        "fbc9a163143eaecdda0542e7c455331749802581b5f52f842f68f47e4060f8a7",
+        "edf528279e4aaa8e955668ecef6252dbf814c7321d2fda205d551855cab22f0e",
+        "4b48c7d10782d37dc6ea9c39d0df08e018db94a800824f835eb73b867c2ee724",
+        "75ba50146ace8d36e5522786e3af46cce2aadbc2717a7cdd5509ed00a7187738",
+        "e07090a8c7d6fa82ff28f82179e0c3f70005c2f949ff147ec9b93298b282536d",
+        "16937da5c0de147f1af3a4f8f848d9dd820f6fd2a0562b46496fac9d9095efa0",
+        "81c711e802e3087ed6aea967364e07d35e56322523c895d2c025f0f371d35db2",
+        "45bb4f0313d5c2ce9870d7a36a434d4dfb64e03c31e7ee1c2349c47134e092e3",
+        "e9adf765ba5ecde9a8ee0ba74700076d6b1b34b22f71fd267538b8656ebb1237",
+        "9dc8f43691b0f3d42c37819797cdba326358e6f7ee09319b943c6a1cea6df00f",
+        "49eebce205c179a2258de1ebdf14a4c136eef4badf5d454a7900be134b89a8c9"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 28,
+      "score": 0.07142857142857142,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction height adjustable high density easy install easy assemble home office chairs living room color type 7 grey]",
+        "click[b09p8d2q1q]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d3e2de9fc416d98b98fdff46d67b31d10fdc41ec425f0d2a4cd4af227e6cd633",
+        "744ddacd767fb2bc4fa23773f7571d7858829708b58a828add6b78d73b6aabc6",
+        "604f2297590bcc5062e919d1e32f2def1e2bbba340cbc89243cc16b33df66bb5"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4191,
+      "score": 0.7142857142857143,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction butt lifting light weight women s shorts high waist tummy control color black size medium]",
+        "click[b09qcp4579]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "3cf65a656ee771aaba414fec9d96fb5d540b589fc9a2f21f8b5374ab98a30cde",
+        "3acaab1220cfec01524cc20fbe5f307dd66953aa35814aa409fe111f39f075a5",
+        "15f8ec4e8a8888009545dafd51ffa3346cfd6906abb3c9aaad1fac205ee0c664"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4394,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z nude]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f0cae3f7decf12fa1141eb4210533d20ccc938834d9ed3936376befca58c83b0",
+        "45a98584bcff63c62f5d03c63bce859a90702b1c1a3de0a06ec65fc35d509c08",
+        "76231245b7693570d09df66e4dbc02a576cae06886066f13d3a86a2c6402586a"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4688,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction machine wash men s tuxedo shirts cotton heather needle sleeve classic fit color dark heather white fit]",
+        "click[b07t3vmgdg]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]",
+        "click[x-large]"
+      ],
+      "anchors": [
+        "fd88b8eb85390e3e96e4d3217bc3145e36ee003ae10e8c6a2092e5d664ef9c42",
+        "629249f4e2e38c8b9b86658ee98db224d0c5192714ee175f70e9eebea42f5eee",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7",
+        "eb1a84c1e7695b0138189365a1f3c4d6575b5d15969922271cd23d6708c223e7"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6426,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z black]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "1574b355e89a6dfb35e8b7fcf420c973ab6bf58ba618b6baa2bcc058b32daa04",
+        "d53fce0101457743ed465e66f1fbbb8aea07daaf4818b140e836c8e4f9a9f6b2",
+        "d9a8a7c5df84b0706a970e43bf23ce25008585f3e499e2bfc338871a33574c24"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5989,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction wall mounted tv stands high gloss storage space living room color walnut tv stand 70 inch tv]",
+        "click[b09s6s7lg1]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]",
+        "click[walnut tv stand for 70 inch tv]"
+      ],
+      "anchors": [
+        "da31099261b06a9c4a9eb7c30802bd272d1150502d175eb47f8b39479b524775",
+        "1e1c476ed01b0e1b3ac7a372c407cbe177110a0489e9ba44a2396f9864f8c3ba",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d",
+        "a29bab82a79a8145317e0b986346b8c6875b66d18722759b9e87374e80830a1d"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3272,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction teeth whitening easy use children s dental care color e]",
+        "click[b09q55jlcs]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction teeth whitening easy use children s dental care color e]",
+        "click[b09q55jlcs]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction teeth whitening easy use children s dental care color e]",
+        "click[b09q55jlcs]",
+        "click[reviews]",
+        "click[back to search]",
+        "search[instruction teeth whitening easy use children s dental care color e]",
+        "click[b09q55jlcs]",
+        "click[reviews]"
+      ],
+      "anchors": [
+        "f3935e9bf20f376f51dbd23e0a82e6be6c0db2f8ca1eb3471b46e669b6dda4aa",
+        "593db3ad9eff488ae3a01bb5bf084cb7b3edc479cd13b59b815258cd26039b72",
+        "71ed91a7b7431847369e8522072d9856cf7be67abe60ca875cd4ba21c951abb5",
+        "7d7f6a1bc2f19668854e160098c222de1ec84e07cb3d727f778c7186cb757cef",
+        "f3935e9bf20f376f51dbd23e0a82e6be6c0db2f8ca1eb3471b46e669b6dda4aa",
+        "593db3ad9eff488ae3a01bb5bf084cb7b3edc479cd13b59b815258cd26039b72",
+        "71ed91a7b7431847369e8522072d9856cf7be67abe60ca875cd4ba21c951abb5",
+        "7d7f6a1bc2f19668854e160098c222de1ec84e07cb3d727f778c7186cb757cef",
+        "f3935e9bf20f376f51dbd23e0a82e6be6c0db2f8ca1eb3471b46e669b6dda4aa",
+        "593db3ad9eff488ae3a01bb5bf084cb7b3edc479cd13b59b815258cd26039b72",
+        "71ed91a7b7431847369e8522072d9856cf7be67abe60ca875cd4ba21c951abb5",
+        "7d7f6a1bc2f19668854e160098c222de1ec84e07cb3d727f778c7186cb757cef",
+        "f3935e9bf20f376f51dbd23e0a82e6be6c0db2f8ca1eb3471b46e669b6dda4aa",
+        "593db3ad9eff488ae3a01bb5bf084cb7b3edc479cd13b59b815258cd26039b72",
+        "71ed91a7b7431847369e8522072d9856cf7be67abe60ca875cd4ba21c951abb5"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6454,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 36 pack mix size small]",
+        "click[b07n7tdkxq]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]",
+        "click[12 pack tank top undershirts]",
+        "click[12 pack mix short sleeve]"
+      ],
+      "anchors": [
+        "9d12ff8173b64896424a970d45803c1e062b0f3c15d4ebcd94ee4fc98589b1c8",
+        "9daad8abb60e2c13a0ff63d2d2d310e0936d5afc8a58872e8d5e84493f03665c",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b",
+        "bd3829021110998b0924605a05069a061c24f444a2f66e50126c43db159cdb6b"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 316,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color b yellow size]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]"
+      ],
+      "anchors": [
+        "2a43354920697b7a5450ab19e06a7244d68e9316c0999513362a9e55562ec046",
+        "68b8da3a5e5cbce8966ed3764864dec0941a11736eb259f4b243baada46507c5",
+        "81e21ca4d11f990a9023ff20da1f97e5be61dba00c950002cb20842e8f1a8c87",
+        "f4f136b8f26cfa02d449b6f4e316de4d26119e747d54d76f63e71edda25c8af2",
+        "87ff1264bd7fbf0c79690ecc4ab0e4ef759ffd6df9cb379f423895c06339c1a9",
+        "e1e4b3f1289a80ce3d7d4e907a980bfc7de7504f8dd19fbaee3853f2a4f0ba9c",
+        "f6cbba397e2bceef962f2de00b59c8bb0eb417ebef3c6b16b7a169e1c0d6a41b",
+        "ce3386959e56a162a83525eb3810bd7fad762074f9e3b033604bf34c28ed4081",
+        "77e94655cd3289c4a8691e2f4306150c86ca834b9051c31337be52a1718c8ed1",
+        "a0743a894dde2699fa81ce47adc0f5746ee4bfcc8b10560ecee04fdd8daed00a",
+        "0ab5108da61932ddbdf567a10e38df9fc5041873aa0349fd9bd7e002d12c7d3e",
+        "2564342c6a0adbc84c49b11cad28ca5e43c22af1a8709da358f50f349254c82a",
+        "3419ea80d1a43e8f839b27423aa8984dac85d6975e169ad2525bf798a157c411",
+        "1362d5bd905477dde7b3ad5f25dd98cb283c5ae1c0916aef8a7b6405350378e3",
+        "7741cab4595fb26e95a25bb7b4932ab57aaa0ddc122de9e6491fa71c267546f3"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6633,
+      "score": 0.2857142857142857,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e white size]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09pvnlvrw]",
+        "click[< prev]",
+        "click[b09pvnlvrw]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "0c91522fe989b56bef03b3091e86b2874ecbad0f695d7b330a4e41b13e3bd7b2",
+        "c3cdd7f802f37615f2777b4589f1f0321b39d48a0406fecc74ac4ad1b8f1301e",
+        "9f1b3104a43832653883a3e49f1010254827ee6f325765f5700ab138eaf909dc",
+        "7d9aa6eb29624e97a3ac8c07d51eb050730e98b0f7e8dbba790aa61a73188e5e",
+        "7a0620f748deae1f644737521ad14f9a4316607380afe730ba7f35e7c650000e",
+        "6397f5acefc0275905144fce433d7c1c221ed5d27a8fbeca7ebf11da82037c13",
+        "d9ca0ec791eaba7b2b395d64849bc798e6151fe504a2542ec525c631a197fe33",
+        "6397f5acefc0275905144fce433d7c1c221ed5d27a8fbeca7ebf11da82037c13",
+        "d9ca0ec791eaba7b2b395d64849bc798e6151fe504a2542ec525c631a197fe33"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 4585,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color navy red item shape round size 21 in]",
+        "click[b07fkgqkz1]",
+        "click[21 in x 35 in]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "46a516e27f30f808499c29ebbc03413f8166d0d804217a088f45165e5e4d8461",
+        "6a6bf56ad6f93de323ae002d429cb344d5e8e875a53b267aaa87d6cc2513ac5b",
+        "a752544a2ae7d84bb1868490c77b8af144270740f548d3d817e586e6df839f2a",
+        "a752544a2ae7d84bb1868490c77b8af144270740f548d3d817e586e6df839f2a"
+      ],
+      "trimmed": 0,
+      "capped": 2
+    },
+    {
+      "id": 2889,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[12 pack tank top undershirts]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[12 pack tank top undershirts]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[12 pack mix]",
+        "click[12 pack tank top undershirts]",
+        "click[description]"
+      ],
+      "anchors": [
+        "45868076be391362072fd4166d5ac10f331bad03e2999e3425318fa0ef893c9c",
+        "6c7ef9280ed0f672014a8deae08da9b7468dfd5b5f82d302fd7c91f8f816269a",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "5821dd2e5347e262cee804b0e9e4c26fd3ee587ac6d00d2897f569c4ef57a175",
+        "45868076be391362072fd4166d5ac10f331bad03e2999e3425318fa0ef893c9c",
+        "6c7ef9280ed0f672014a8deae08da9b7468dfd5b5f82d302fd7c91f8f816269a",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "5821dd2e5347e262cee804b0e9e4c26fd3ee587ac6d00d2897f569c4ef57a175",
+        "45868076be391362072fd4166d5ac10f331bad03e2999e3425318fa0ef893c9c",
+        "6c7ef9280ed0f672014a8deae08da9b7468dfd5b5f82d302fd7c91f8f816269a",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d",
+        "70a421fe53a970258335a80beacfdac00d764a3e8697f95b822bf4d969b1e06d"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3444,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color navy multi item shape round size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "18ff0ba45ffab21e5471fd3e23ef97f0b226f27d92b5f1a4eec2e0997e9a2c49",
+        "f336f1712c9ab0a2d5d10362b6de3fac8cfbcad02a6d0eaeed34a8fe9897fc07",
+        "e42a64a77c4ce42896de5bab2790579f3761924f1e7a95d1504f9391b5e8b760"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2689,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction teeth whitening easy use children s dental care color d]",
+        "click[b09q55jlcs]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "0bba1dcee94d0f0137a3d13f8a9c09020bb5d7b4886c0659f5361ef10a0905fd",
+        "89bdd352c832d7247ba094f1f477a6a28e59699f2deca56d1c12bfad5f2488a5",
+        "a6359b671a000bcd48e6a632a73fc2c66dff8995dac9e645d2eeb09289fc5a21"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 1236,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e white size]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d1d4a0b4cc03e46d43b5ab496bc688b52fce9eebdf08a74a61726f20676f2460",
+        "ad8d65722ccbcbb3d153256073587e2d078a7dbcfe4b7a28f60bbfe4b311fbaa",
+        "183a63ea4240337a0200fa2ab623c53b6118ac68586093d1e8001c156222cd0e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 279,
+      "score": 0.03333333333333333,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold hand wash machine wash men s t shirts tanks color gold 1 size xx large]",
+        "click[b09nd9dp7j]",
+        "click[< prev]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09hy9xb8p]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "81c182570fd7d149531179c77b4edaf7b9751c53957c610032cac06dd7a38dcd",
+        "3fccd4a69732b0cee66ce7712626b2419d6bca8dafb7443488f737e605a2745c",
+        "dbc9b4833f0ff3ea6cfdd2c767d937e524765bc5af0f40052324b4c31d500787",
+        "3fccd4a69732b0cee66ce7712626b2419d6bca8dafb7443488f737e605a2745c",
+        "346877bee4daede79c8c8ff408d538eff5d32096165b5a9850aee390d0637876",
+        "ec038820ae3bb6ee2ad7e78501be8bc90b240a24051fcd9982eb50ac1749655e",
+        "4a8004ae62be2e5093210f12fbff5b8b2c27a78293b3f49b3d1499944fc2aad1"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2479,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color black gray item shape runner size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "3e34640a35b261495a383ef29e97d561f790701b8e82fc34010fe8fc778722a7",
+        "999b2fad3326886df4a7903a353d557c2c522bf13361d8d78700d910df11cfde",
+        "cde4a6b63043d95c98109bd7724323c079c950bc9e5b010f0bb5be2bb6936601"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 4895,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction open toe women s flats rubber sole daily wear color black size 7]",
+        "click[next >]",
+        "click[b07rpmcnkd]",
+        "click[black]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "6018a655fe92db388171929541feb5ad4c577a01ef7aa49aa052b51fa0ac5b2c",
+        "5e419d23291a60db8df7c03c1c666534cd4dbcc136d2439e65cda3cde209c957",
+        "f527ed14bd08c6d5b50de3d25b16ba3e1a015facd2f918eb202bffa9b95ec3b3",
+        "48278e513d6201dd7e04b5b91513c12407ad81505bf80810be3aa6ff4c44ab51",
+        "48278e513d6201dd7e04b5b91513c12407ad81505bf80810be3aa6ff4c44ab51"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 327,
+      "score": 0.1875,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color lavender size]",
+        "click[b09m63b87v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "4effc72d522742ecc70b76cacbd1aa043ff82777bd402eb9bcfbcc06f5eef249",
+        "c7fe42ba7a632e6d22f336cb58d1dd48635f72ce4093bd36008d5d3cbf1b9b5d",
+        "0ff1c359c9e7e66fd5f94f0a597a0317142bceeaae98c90b24b559e2b7c9756b"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 3368,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown black item shape rectangular size 1 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ef4544a82b5b29a602892cd320f44dc7cfbc0c3499cb5d6a0ffb464c0f6a1442",
+        "0a9f0bd96978398f2ee7f8edcaaa7bbafd0b21bf766d053ad1656ed0efc991e6",
+        "3cc1ca4034197d022db8f8a6049b8cb226f56238db4be76041e84c14a444ccbd"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 5863,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction women s jumpsuits rompers overalls button closure quality polyester polyester spandex long sleeve daily wear color wine]",
+        "click[b09nds8f4v]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "2fb3eed76f41cf7ab50bf18e9ce020f46fd65cf489fedf10993447cfc6194b58",
+        "997404dff670d926faaa7e4f1bce775b315a9873276712217c538655e76f286d",
+        "7c31f5e6233e5aef99ba86e939aa3d7f5a872b4606906763ccd7c93624204a22"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3686,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown beige item shape rectangular size 3 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "c67905a4c972d178574fc63fd3d60251aba4261e36a262b3e81409580e2cf71f",
+        "dd6fcf5f5f742583434e9261a8654feef86c9e7ef2cddeebcf509ae6116e1cb0",
+        "3575886fcadf356d8c30ccdf87e0d3aa4614e450bc6e41b373749f92dd9a6af4"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 505,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction officially licensed machine wash men s t shirts tanks polyester heathers heathers cotton cotton heather needle sleeve]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "6150b0890475b7b28180390ca9ae35a75617099eeb8c7a29606255a63f450664",
+        "73c27830c2e33e4b3bd118ce1bc965418b802c90bba8a4073e6a6011e4ec7b91",
+        "446021ed051e65db911efd135e6586f932667fe791888a7411a8bf028aab58e7"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 427,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color brown black item shape runner size 5 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "2bdafa2cba5e950a15d38cbd0a40d53d5950be3be4a7bd26fd5912bb8eddb623",
+        "a0cb8b60cce9614a77d18e791568a6314afcf0417ccf4d4859ef17c1de3e4b2a",
+        "edb90434256060a95f18a76d4e2a67db6fe4e51a48cac6c5e26e4f3b1161dbf2"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2647,
+      "score": 0.0,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction officially licensed machine wash men s t shirts tanks polyester heathers heathers cotton cotton heather needle sleeve]",
+        "click[b09q8rd8yn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "525f8412322de4d3b9be7a23e35f2ff3bad834ce875309190c6c6ed7cbd94acb",
+        "bd52434d6cd95d99e5b8271d5d279264f74294869cd756969f2f60a8b1b2c5a3",
+        "50ff048b8e6e608ff8e8b87ab17a62fa0236d16b7c535d6802f49ea65af9df20"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 276,
+      "score": 0.42857142857142855,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction men s t shirts tanks short sleeve fashion design long sleeve button closure color e purple size]",
+        "click[b09qqp3356]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "77aee49c90a4ebd1c528c9a88f7a291291bffaf82dd91d4e3eb239ad8052d75e",
+        "dcaa55cfb3b737048802ecebae288bbebd5787943b4757d67d415aa39fa35ad8",
+        "e067ad36ee62cbc0ec97aba1359302c50f7cb4e7be675a2e8a5a29a5978bf4f0"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3658,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction quick drying women s swimsuits cover ups nylon spandex long sleeve color purple size tag 4xl us]",
+        "click[b0861gwjv2]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]",
+        "click[purple]"
+      ],
+      "anchors": [
+        "95bca75763f28cccf7f50489a4f2bd39fc65e839c09b8ddfca5af7bb6ee87798",
+        "4b5be6e89d2e211cab860d9e395898c850d26ee96691b6e9c5a6c771667c0d7e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e",
+        "37eb7a0958be4715753a90ae5ed72f48a00cc0bf6b3b8735e1895b7b8fa6e73e"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3561,
+      "score": 0.6666666666666666,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction quick release hands free iphone accessories wireless charging color windshield kit style windshield]",
+        "click[b08qrhvs6n]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "ec8b01b7aa388f166b2f69e725b70dff5df90c57126ae0b438d59e06ebc4ce90",
+        "870a718cce81ec8169e604af6e821dd8d217b25d8fb910073ab99f9544050b9b",
+        "5a448dd6e9a1fe768611b8ef5b7e45da4df3b8f615aebf1c4d94998cc3b24b34"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 6318,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe orange item shape round size 3 ft]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "f6cfcbddbbd8ad6c81e43cdcd8f7dd9f2badf627fa83db582fead433de29f2bd",
+        "d4f66fef068274d98a90aa332fa2bce58375e82bed003c923976a15dbd7eb81d",
+        "5da36cc43d8dfea18c8d7443957c6140928a6df413e844cd4022f442fb41bf75"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2247,
+      "score": 0.5,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction home office furniture sets dining room living room color taupe item shape rectangular size 5 ft 3]",
+        "click[b07fkgqkz1]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "d3caf92dd65f3bea40e6d9367d13b6505e02d73de45f7ff2fa0c0473896119c4",
+        "39634c956a179d10aef68664319b13cfc435ab452a6bfd1268d457fc9c1e3d19",
+        "97bd40fc55730191d0a1f205b92ee2944a755e10355ef73e2144268cef63bba5"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 3898,
+      "score": 0.25,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction non slip easy clean ottomans living room]",
+        "click[next >]",
+        "click[next >]",
+        "click[next >]",
+        "click[b09ntccvgx]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "a0f99b0ddf68db807daa96e52e724e98e19dad053623899a36a354d3628779e8",
+        "0b930b61ef02b2382cd5cda4d8085233f1188eead0db7661a1d3d4ae9120ed7b",
+        "02f9b77767b9ba66b12ed5eaab2b99385b6d1a6fb90db0ad7038970982c47dd4",
+        "436b6e1e812c0f6c24ded6aa9f968e48c18056c1e211e6d369ece2a960289056",
+        "8924749e39ea04e693d9d5c18af3a5241e17d68f24855ac937bff55163c8bf77",
+        "6de03cdd3d20257fd169e96077e38ff0c4c422664b33d09753a964acb2234cf0"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 5339,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack mix short sleeve size]",
+        "click[b07n7tdkxq]",
+        "click[description]"
+      ],
+      "anchors": [
+        "df81121b1ea86b2efe87ab9e6d008a8a6eca7fcf563814d64ff65912def1e51f",
+        "c9ce0cab9975535d488d057bae9de785d0c4a6a98ae338d525787bf7d9be5e9f",
+        "5509306d56265012f39a2840b108d11a363d49c146df922e672a1bc66fc9c73c",
+        "03f8e41dad293726f81d465f3519b30b1bbbe262d3944199979b8c05a2cc28df",
+        "df81121b1ea86b2efe87ab9e6d008a8a6eca7fcf563814d64ff65912def1e51f",
+        "c9ce0cab9975535d488d057bae9de785d0c4a6a98ae338d525787bf7d9be5e9f",
+        "5509306d56265012f39a2840b108d11a363d49c146df922e672a1bc66fc9c73c",
+        "03f8e41dad293726f81d465f3519b30b1bbbe262d3944199979b8c05a2cc28df",
+        "df81121b1ea86b2efe87ab9e6d008a8a6eca7fcf563814d64ff65912def1e51f",
+        "c9ce0cab9975535d488d057bae9de785d0c4a6a98ae338d525787bf7d9be5e9f",
+        "5509306d56265012f39a2840b108d11a363d49c146df922e672a1bc66fc9c73c",
+        "03f8e41dad293726f81d465f3519b30b1bbbe262d3944199979b8c05a2cc28df",
+        "df81121b1ea86b2efe87ab9e6d008a8a6eca7fcf563814d64ff65912def1e51f",
+        "c9ce0cab9975535d488d057bae9de785d0c4a6a98ae338d525787bf7d9be5e9f",
+        "5509306d56265012f39a2840b108d11a363d49c146df922e672a1bc66fc9c73c"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2285,
+      "score": 0.07142857142857142,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction height adjustable high density easy install easy assemble home office chairs living room color type 7 mustard]",
+        "click[b09p8d2q1q]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "cf80b346b129555e214dedc8a41be23bcb1916c09f78d81fd45299364fc5bbd4",
+        "1eac27e5e52cc6ef41f7ea99ae803ee4c05ee81644554d620f2d7f340d3f811e",
+        "47c664fc19a0d85a939e347ecb9a7c383a8774da1fa30e7d8c8232f17e0cbbb8"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 2637,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z black]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "3e561d934f1418fd175c6af557ff86008df27f904516bb797b07cf92882009b4",
+        "730e70aef0996fe8a28dfdbd8b1f60651b042b638244aa6d73bec1935b57c343",
+        "5550f72b5b5acc3dfc83d48bc55c2996e226804f569839c33007eeac9cb50445"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 2584,
+      "score": 0.75,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction wash cold machine wash women s suiting blazers button closure polyester spandex long sleeve color z black]",
+        "click[b08dxl22jn]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "5ceff65fc22c34dc32d4a915a2605d137b355ccb8e0308088cd85f04198cad92",
+        "8427bf929b7a1e3fa2517f255a206d066b7b24ec4ace70e7506134f31d9fed46",
+        "31757520652d4596ad72aad1021700c46a845b43c52a2ba5c6b0eab609496a21"
+      ],
+      "trimmed": 0,
+      "capped": 1
+    },
+    {
+      "id": 6164,
+      "score": 0.5714285714285714,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction slim fit loose fit women s tops tees blouses long sleeve short sleeve color a01 blue size]",
+        "click[b09qgk5xhz]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "48a95f8d1c27eaa5b312aaed8cb027ca33bb803a035ef4266095a374354d8b77",
+        "64438631751cadce443c05fe252f2ba9855bd7c2d3f52fcb52c0aae4f4dfb877",
+        "af46c68b7b74d6e974fd7ac83655f39f8267c39c91245ddf8208e92bb79379ba"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3271,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color khaki size small]",
+        "click[b09nd8p2qr]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color khaki size small]",
+        "click[b09nd8p2qr]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color khaki size small]",
+        "click[b09nd8p2qr]",
+        "click[description]",
+        "click[back to search]",
+        "search[instruction hand wash machine wash women s dresses quality polyester long sleeve color khaki size small]",
+        "click[b09nd8p2qr]",
+        "click[description]"
+      ],
+      "anchors": [
+        "ad260d78355059ce5096feaebad6dcd7bfae0fc57fbccba4dde84be6ffda4501",
+        "a163187f22ad5e20ac40fa2af63225dd47633880383dd56df4cba10be4971f42",
+        "acc0e95fd545c097042a4a78e82f22c9e65d026f3d13a746e5dfd6ba37d3e3c8",
+        "e7f5682bf8be66eb8c474ae07f7beb6756a3fe50e08dc1dc258f42c63e30b4cc",
+        "ad260d78355059ce5096feaebad6dcd7bfae0fc57fbccba4dde84be6ffda4501",
+        "a163187f22ad5e20ac40fa2af63225dd47633880383dd56df4cba10be4971f42",
+        "acc0e95fd545c097042a4a78e82f22c9e65d026f3d13a746e5dfd6ba37d3e3c8",
+        "e7f5682bf8be66eb8c474ae07f7beb6756a3fe50e08dc1dc258f42c63e30b4cc",
+        "ad260d78355059ce5096feaebad6dcd7bfae0fc57fbccba4dde84be6ffda4501",
+        "a163187f22ad5e20ac40fa2af63225dd47633880383dd56df4cba10be4971f42",
+        "acc0e95fd545c097042a4a78e82f22c9e65d026f3d13a746e5dfd6ba37d3e3c8",
+        "e7f5682bf8be66eb8c474ae07f7beb6756a3fe50e08dc1dc258f42c63e30b4cc",
+        "ad260d78355059ce5096feaebad6dcd7bfae0fc57fbccba4dde84be6ffda4501",
+        "a163187f22ad5e20ac40fa2af63225dd47633880383dd56df4cba10be4971f42",
+        "acc0e95fd545c097042a4a78e82f22c9e65d026f3d13a746e5dfd6ba37d3e3c8"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 193,
+      "score": 0.3333333333333333,
+      "won": false,
+      "done": true,
+      "actions": [
+        "search[instruction machine washable men s t shirts short sleeve tumble dry color 12 pack tank top undershirts size]",
+        "click[b09qgk5xhz]",
+        "click[buy now]"
+      ],
+      "anchors": [
+        "eb56714403feebf7615825765fc7138ca430dd815717ed52aaa93b512d293355",
+        "778822ea2329ce9a806cd39b9d3aaf17806a1b0e0e252dee43ff0d24e98da41b",
+        "4ca31a71f69f57335f1da55aae2df4649c3c1f3f30e8929416402d8eca1394a9"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    },
+    {
+      "id": 3189,
+      "score": 0.0,
+      "won": false,
+      "done": false,
+      "actions": [
+        "search[instruction wall mounted tv stands high gloss storage space living room color wood grains tv stand 70 inch]",
+        "click[b09s6s7lg1]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]",
+        "click[wood grains tv stand for 70 inch tv]"
+      ],
+      "anchors": [
+        "db424aea013821e655c6ec6f22aa8d4ad4297ccf89958a384dd778d480a72fa1",
+        "e5648faa44401e524a5d731118c36c051f98d1079bd380e59cbe5b560a32c92a",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d",
+        "6fe9d7d398e41ab765e61f18ec8acefb360aaa7407674726a922aa4eb2903e4d"
+      ],
+      "trimmed": 0,
+      "capped": 0
+    }
+  ],
+  "metadata": {
+    "method": "grpo",
+    "seed": 17,
+    "profile": "small",
+    "base_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "schedule_sha256": "7f6aabe6ba47f6c9d1cb2e43e3fc19367da1ea7856d4eb5fd87a94be4a9edc85",
+    "dev_sha256": "7d21ed2ccb85d5593545d9954a7edfb18014561a261e7d7532bfdc05276da8f8",
+    "adapter_sha256": "8573de6e5c98db7d0055477b6dd96ed916a33badd9ab3a6abd3dce826b1a16cb"
+  }
+}
