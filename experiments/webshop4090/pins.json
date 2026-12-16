@@ -1,0 +1,11 @@
+{
+  "examples/grpo_trainer/run_webshop.sh": "cfb8f1335c3819e4489f414255c84b319d18f45646495b324e299f202173db04",
+  "verl/workers/fsdp_workers.py": "c4ccd8c2252274aecd334faf5041ddabe40b3cb8ed7820ddb6170ecaa2ea6759",
+  "verl/trainer/config/ppo_trainer.yaml": "39f1b02c6445738020e54dd586d52f3a34330daef8145358593cb133bbcdc8be",
+  "verl/trainer/ppo/ray_trainer.py": "0e05799451a27edf48b5b6bdf236548e706b4ce8a79428a5df17c29d8bebb231",
+  "verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py": "754aaf46e98460ec9fe86755284e41943a32b59c9898f41be4ebb370e497eadf",
+  "agent_system/environments/env_manager.py": "f8b36c95bf347e8cdb392dd4d80ca32c4b10d5335ace6216c8c5eb1c1207d62c",
+  "agent_system/environments/env_package/webshop/envs.py": "091d0f455ce0da45b270eff49e9cd21eb0d74efc8ca104afb8de58bf91d3d50c",
+  "agent_system/multi_turn_rollout/rollout_loop.py": "325a6df87f7d152e1f2a7de4c43cffe36c5fdd8f9848b76f523f83ba0ebcf845",
+  "verl/workers/actor/dp_actor.py": "4be6cd06f51dc9f59f1ebe174d53a50c604a9539e4470f2fc7f3c16fbfb072df"
+}
