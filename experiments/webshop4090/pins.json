@@ -7,5 +7,8 @@
   "agent_system/environments/env_manager.py": "f8b36c95bf347e8cdb392dd4d80ca32c4b10d5335ace6216c8c5eb1c1207d62c",
   "agent_system/environments/env_package/webshop/envs.py": "091d0f455ce0da45b270eff49e9cd21eb0d74efc8ca104afb8de58bf91d3d50c",
   "agent_system/multi_turn_rollout/rollout_loop.py": "325a6df87f7d152e1f2a7de4c43cffe36c5fdd8f9848b76f523f83ba0ebcf845",
-  "verl/workers/actor/dp_actor.py": "4be6cd06f51dc9f59f1ebe174d53a50c604a9539e4470f2fc7f3c16fbfb072df"
+  "verl/workers/actor/dp_actor.py": "4be6cd06f51dc9f59f1ebe174d53a50c604a9539e4470f2fc7f3c16fbfb072df",
+  "examples/gigpo_trainer/run_webshop.sh": "bcd1455ecf375d6300318719e7850031d4f50a28a12faedd2773c48d00168a45",
+  "verl/utils/checkpoint/fsdp_checkpoint_manager.py": "f2edcae2250dc4604532c7dd9af03d3720b54f3f78022ad13dd921d2ddc8b45c",
+  "verl/trainer/ppo/core_algos.py": "eff6a236c1fa6c61c49a776891e58ab9a212b114f3e4163732efcbcdc8245ec4"
 }

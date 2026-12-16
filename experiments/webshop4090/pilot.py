@@ -21,12 +21,13 @@ def require(ok, msg):
         raise RuntimeError(str(msg))
 
 
-def command(src, model, out):
+def command(src, model, out, method="grpo"):
+    require(method in ("grpo", "gigpo"), method)
     # Read the original flags as data, never invoke or eval the upstream shell.
-    body = (src / SCRIPT).read_text().split('python3 -m verl.trainer.main_ppo')[1]
+    body = (src / Path("examples") / (method+"_trainer") / SCRIPT.name).read_text().split('python3 -m verl.trainer.main_ppo')[1]
     flags = dict(arg.split('=', 1) for arg in shlex.split(body.replace(chr(92)+'\n', ' ')) if arg != '$@')
     variables = {'$train_data_size': '16', '$val_data_size': '128',
-                 '$group_size': '8', '$ENGINE': 'vllm'}
+                 '$group_size': '8', '$mode': 'mean_norm', '$ENGINE': 'vllm'}
     flags = {k: variables.get(v, v) for k, v in flags.items()}
     changes = {
         'data.train_files': str(out/'text/train.parquet'),
